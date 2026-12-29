@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Gerado por scripts/gerar.py a partir de conteudo/. Não edite à mão. -->
+<title>Curso de NLP e text mining grátis em jogo: TF-IDF, sentimento, Word2Vec e BERT · Lyrebird.nlp</title>
+<meta name="description" content="Ementa de um jogo grátis para aprender processamento de linguagem natural (NLP) e text mining em Python: tokenização, TF-IDF, Naive Bayes, análise de sentimento, NER, LDA, Word2Vec e BERT. Em desenho, em português e inglês.">
+<meta name="theme-color" content="#f2ead9">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://yucavalcante.com/lyrebird-nlp/">
+<link rel="alternate" hreflang="pt-BR" href="https://yucavalcante.com/lyrebird-nlp/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Code Fauna">
+<meta property="og:title" content="Curso de NLP e text mining grátis em jogo: TF-IDF, sentimento, Word2Vec e BERT · Lyrebird.nlp">
+<meta property="og:description" content="Ementa de um jogo grátis para aprender processamento de linguagem natural (NLP) e text mining em Python: tokenização, TF-IDF, Naive Bayes, análise de sentimento, NER, LDA, Word2Vec e BERT. Em desenho, em português e inglês.">
+<meta property="og:url" content="https://yucavalcante.com/lyrebird-nlp/">
+<meta property="og:image" content="https://yucavalcante.com/lyrebird-nlp/img/capa.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Zilla+Slab:wght@400;500;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilo.css?v=1">
+<link rel="stylesheet" href="css/tema.css?v=1">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Course",
+ "name": "Curso de NLP e text mining grátis em jogo: TF-IDF, sentimento, Word2Vec e BERT · Lyrebird.nlp",
+ "description": "Ementa de um jogo grátis para aprender processamento de linguagem natural (NLP) e text mining em Python: tokenização, TF-IDF, Naive Bayes, análise de sentimento, NER, LDA, Word2Vec e BERT. Em desenho, em português e inglês.",
+ "url": "https://yucavalcante.com/lyrebird-nlp/",
+ "inLanguage": [
+  "pt-BR",
+  "en"
+ ],
+ "isAccessibleForFree": true,
+ "educationalLevel": "Intermediário",
+ "teaches": [
+  "processamento de linguagem natural (NLP)",
+  "text mining",
+  "tokenização e BPE",
+  "stemming e lematização",
+  "bag of words",
+  "TF-IDF",
+  "similaridade de cosseno",
+  "Naive Bayes",
+  "análise de sentimento",
+  "reconhecimento de entidades (NER)",
+  "LDA e NMF",
+  "Word2Vec",
+  "GloVe",
+  "FastText",
+  "BERT e BERTimbau",
+  "NLTK",
+  "spaCy",
+  "Hugging Face Transformers"
+ ],
+ "image": "https://yucavalcante.com/lyrebird-nlp/img/capa.png",
+ "provider": {
+  "@type": "Organization",
+  "name": "Code Fauna",
+  "url": "https://yucavalcante.com/code-fauna/"
+ },
+ "author": {
+  "@type": "Person",
+  "name": "Yury Cavalcante",
+  "url": "https://yucavalcante.com/"
+ },
+ "offers": {
+  "@type": "Offer",
+  "price": 0,
+  "priceCurrency": "BRL",
+  "category": "Free"
+ },
+ "syllabusSections": [
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 1: Caixa de tipos",
+   "description": "Texto como dado, codificação, acentos, emoji, maiúsculas e expressões regulares (regex)"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 2: Composição",
+   "description": "Tokenização por palavra e por pedaço (BPE), frases, stopwords, stemming e lematização"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 3: Prova",
+   "description": "Contagem, frequência, n-gramas, bag of words, nuvem de palavras e seus limites"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 4: Peso",
+   "description": "TF-IDF, similaridade de cosseno, busca por palavras e palavras-chave"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 5: Triagem",
+   "description": "Naive Bayes, regressão logística, SVM linear, treino e teste, precisão, revocação e F1"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 6: Humor",
+   "description": "Análise de sentimento com dicionário e com modelo, negação, ironia, nota e texto que discordam"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 7: Nomes",
+   "description": "Reconhecimento de entidades (NER), regras, padrões, relações simples e anonimização"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 8: Gavetas",
+   "description": "Temas com LDA e NMF, agrupamento, número de temas e nome dado por pessoas"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 9: Vizinhos",
+   "description": "Word2Vec, GloVe, FastText, vetores de frase, contexto, analogias e viés"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 10: Máscaras",
+   "description": "BERT e BERTimbau, atenção em conceito, palavra mascarada, uso pronto, ajuste fino e custo"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 11: Margens",
+   "description": "Rótulos, concordância, desbalanceamento, vazamento, variação regional, viés, privacidade e textos gerados por IA"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 12: Primeira página",
+   "description": "Projeto final: de textos brutos a uma decisão"
+  }
+ ]
+}
+</script>
+</head>
+<body data-titulo-pt="Curso de NLP e text mining grátis em jogo: TF-IDF, sentimento, Word2Vec e BERT · Lyrebird.nlp" data-titulo-en="Free NLP and text mining course as a game: TF-IDF, sentiment, Word2Vec and BERT · Lyrebird.nlp" class="lado-esquerda">
+<a class="skip" href="#principal"><span data-pt="Pular para o conteúdo" data-en="Skip to content">Pular para o conteúdo</span></a>
+
+<header class="topo">
+  <div class="topo-in">
+    <a class="voltar-cf" href="/code-fauna/" aria-label="Voltar para a Code Fauna" data-aria-pt="Voltar para a Code Fauna" data-aria-en="Back to Code Fauna"><span aria-hidden="true">&lt;</span><span class="voltar-tx" aria-hidden="true"> Code Fauna</span></a>
+    <a class="marca" href="#inicio"><img src="img/favicon.svg" alt="" width="32" height="32"><span>Lyrebird<b>.nlp</b></span></a>
+    <nav aria-label="Seções" data-aria-pt="Seções" data-aria-en="Sections"><a href="#jornada"><span data-pt="Jornada" data-en="Journey">Jornada</span></a><a href="#missao"><span data-pt="Missão" data-en="Mission">Missão</span></a><a href="#personagens"><span data-pt="Personagens" data-en="Characters">Personagens</span></a><a href="#projeto"><span data-pt="Projeto" data-en="Project">Projeto</span></a></nav>
+    <div class="ajustes">
+      <button type="button" class="ajuste" data-ajuste="movimento" aria-pressed="false" aria-label="Pausar animações" data-aria-pt="Pausar animações" data-aria-en="Pause animations"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg></button>
+      <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-set-lang="pt" aria-pressed="true">PT</button><button type="button" data-set-lang="en" aria-pressed="false">EN</button></div>
+    </div>
+  </div>
+</header>
+
+<main id="principal">
+  <section class="cena" id="inicio" aria-labelledby="titulo">
+    <div class="cena-arte com-recorte" style="--cel-ar:680/848;--cel-l:211.76%;--cel-x:-109.12%;--cel-y:-0.71%"><svg viewBox="0 0 1440 860" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="cena-t" ><title id="cena-t">Bancada de tipografia com letras de madeira e de metal; na folha impressa em preto, vermelho e ocre, a ave-lira Lyrebird tem penas feitas de vírgulas e letras, e a cauda em forma de lira</title><image href="img/arte/cena.webp" width="1440" height="860" preserveAspectRatio="none"/></svg></div>
+    <div class="wrap cena-in">
+      <div class="hero-txt">
+        <p class="kicker"><a href="/code-fauna/">Code Fauna</a> / <span data-pt="NLP e text mining" data-en="NLP and text mining">NLP e text mining</span></p>
+        <h1 id="titulo" style="--letras:12">Lyrebird<span>.nlp</span></h1>
+        <p class="slogan" data-pt="Escute. Conte. Entenda." data-en="Hear it. Count it. Mean it.">Escute. Conte. Entenda.</p>
+        <p class="lead" data-pt="A ave-lira Lyrebird imita qualquer frase com perfeição e não entende nenhuma. Na Tipografia Eco, você ensina o computador a ler cartas: do TF-IDF à análise de sentimento, ao Word2Vec e ao BERT." data-en="Lyrebird can imitate any sentence perfectly and understands none. At the Echo Print Shop, you teach the computer to read letters: from TF-IDF to sentiment analysis, Word2Vec and BERT.">A ave-lira Lyrebird imita qualquer frase com perfeição e não entende nenhuma. Na Tipografia Eco, você ensina o computador a ler cartas: do TF-IDF à análise de sentimento, ao Word2Vec e ao BERT.</p>
+        <div class="hero-acoes">
+          <a class="btn primario" href="#jornada"><span data-pt="Ver a ementa" data-en="See the syllabus">Ver a ementa</span></a>
+          <a class="btn contorno" href="/coral-py/"><span data-pt="Enquanto isso, jogue o Coral.py" data-en="Meanwhile, play Coral.py">Enquanto isso, jogue o Coral.py</span></a>
+          <span class="status"><i aria-hidden="true"></i><span data-pt="Em desenho · jogo ainda não disponível" data-en="In design · game not available yet">Em desenho · jogo ainda não disponível</span></span>
+        </div>
+        <ul class="stats"><li><b>12</b><span data-pt="mundos" data-en="worlds">mundos</span></li><li><b>4</b><span data-pt="atos" data-en="acts">atos</span></li><li><b>PT/EN</b><span data-pt="bilíngue" data-en="bilingual">bilíngue</span></li><li><b>0</b><span data-pt="custo" data-en="cost">custo</span></li></ul>
+      </div>
+      
+    </div>
+  </section>
+
+  <section id="sobre" class="faixa f1">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V56 H1440 V80Z"/></svg>
+    <div class="wrap sobre">
+      <div class="revela"><p class="rotulo" data-pt="Sobre o curso" data-en="About the course">Sobre o curso</p><p class="sobre-txt" data-pt="Lyrebird.nlp é um jogo para aprender processamento de linguagem natural (NLP) e text mining em Python: tokenização, TF-IDF, Naive Bayes, análise de sentimento, LDA, Word2Vec e BERT. NLP é a área que transforma textos em algo que o computador consegue contar, comparar e classificar." data-en="Lyrebird.nlp is a game to learn natural language processing (NLP) and text mining in Python: tokenization, TF-IDF, Naive Bayes, sentiment analysis, LDA, Word2Vec and BERT. NLP is the field that turns text into something a computer can count, compare and classify.">Lyrebird.nlp é um jogo para aprender processamento de linguagem natural (NLP) e text mining em Python: tokenização, TF-IDF, Naive Bayes, análise de sentimento, LDA, Word2Vec e BERT. NLP é a área que transforma textos em algo que o computador consegue contar, comparar e classificar.</p></div>
+      <dl class="revela">
+        <div><dt data-pt="Para quem é" data-en="Who it is for">Para quem é</dt><dd data-pt="Pessoas de dados, atendimento, pesquisa, jornalismo e direito com textos demais para ler, e estudantes de computação, letras e ciências sociais. Pede Python básico, com textos, listas e dicionários." data-en="People in data, customer service, research, journalism and law with too much text to read, and students of computing, languages and social sciences. It asks for basic Python, with strings, lists and dictionaries.">Pessoas de dados, atendimento, pesquisa, jornalismo e direito com textos demais para ler, e estudantes de computação, letras e ciências sociais. Pede Python básico, com textos, listas e dicionários.</dd></div>
+        <div><dt data-pt="Lugar na coleção" data-en="Place in the collection">Lugar na coleção</dt><dd data-pt="Trilha sugerida: Inteligência artificial. Combina com Raccoon.ml, que ensina a classificar e medir, e com Axolotl.dl, que explica os transformers por dentro." data-en="Suggested track: Artificial intelligence. It pairs with Raccoon.ml, which teaches how to classify and measure, and with Axolotl.dl, which explains transformers from the inside.">Trilha sugerida: Inteligência artificial. Combina com Raccoon.ml, que ensina a classificar e medir, e com Axolotl.dl, que explica os transformers por dentro.</dd></div>
+        <div><dt data-pt="Situação" data-en="Status">Situação</dt><dd data-pt="Próxima leva da Code Fauna, ainda sem número" data-en="Next batch of Code Fauna, no number yet">Próxima leva da Code Fauna, ainda sem número</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="jornada" class="faixa f0">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V56 H1440 V80Z"/></svg>
+    <div class="wrap">
+      <h2><small><span data-pt="A jornada · ementa" data-en="The journey · syllabus">A jornada · ementa</span></small><span data-pt="A oficina, em quatro móveis de gavetas" data-en="The print shop, in four type cabinets">A oficina, em quatro móveis de gavetas</span></h2>
+      <p class="intro" data-pt="Cada gaveta guarda uma técnica. O que você decide limpar nas primeiras ainda muda o resultado das últimas." data-en="Each drawer holds one technique. What you choose to clean in the first ones still changes the result in the last.">Cada gaveta guarda uma técnica. O que você decide limpar nas primeiras ainda muda o resultado das últimas.</p>
+      <p class="intro dica" data-pt="São 12 mundos em 4 atos. Toque numa gaveta para ver a missão e o que você sai sabendo." data-en="12 worlds in 4 acts. Tap a drawer to see its mission and what you’ll be able to do.">São 12 mundos em 4 atos. Toque numa gaveta para ver a missão e o que você sai sabendo.</p>
+
+      <div class="mapa com-lugares placa-embaixo mapa-celular" data-mapa>
+        <div class="mapa-palco" style="--ar:1112/800;--ar-cel:390/1800">
+          <div class="mapa-arte" aria-hidden="true"><svg viewBox="0 0 1112 800" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/mapa.webp" width="1112" height="800" preserveAspectRatio="none"/></svg></div>
+          <div class="mapa-arte mapa-arte-cel" aria-hidden="true"><svg viewBox="0 0 390 1800" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/mapa-celular.webp" width="390" height="1800" preserveAspectRatio="none"/></svg></div>
+          <svg class="trilha" viewBox="0 0 1112 800" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><path class="t-base" d="M0 0"/><path class="t-luz" d="M0 0" pathLength="1"/></svg>
+          <ul class="atos-rot" aria-hidden="true"><li class="ato-rot" style="--x:12.50%;--y:7.50%;--cx:50.00%;--cy:2.89%"><b><span data-pt="Ato 1" data-en="Act 1">Ato 1</span></b><span class="ato-nome" data-pt="Letra" data-en="Letter">Letra</span></li><li class="ato-rot" style="--x:37.50%;--y:7.50%;--cx:50.00%;--cy:27.89%"><b><span data-pt="Ato 2" data-en="Act 2">Ato 2</span></b><span class="ato-nome" data-pt="Linha" data-en="Line">Linha</span></li><li class="ato-rot" style="--x:62.50%;--y:7.50%;--cx:50.00%;--cy:52.89%"><b><span data-pt="Ato 3" data-en="Act 3">Ato 3</span></b><span class="ato-nome" data-pt="Página" data-en="Page">Página</span></li><li class="ato-rot" style="--x:87.50%;--y:7.50%;--cx:50.00%;--cy:77.89%"><b><span data-pt="Ato 4" data-en="Act 4">Ato 4</span></b><span class="ato-nome" data-pt="Edição" data-en="Edition">Edição</span></li></ul>
+          <ol class="nos" aria-label="Mundos" data-aria-pt="Mundos" data-aria-en="Worlds">
+          <li class="no-li" data-ato="1" style="--x:12.50%;--y:24.50%;--i:0;--cx:27.18%;--cy:8.56%">
+            <p class="no-ato"><span data-pt="Ato 1 · Letra" data-en="Act 1 · Letter">Ato 1 · Letra</span></p>
+            <button type="button" class="no" data-mundo="1" aria-controls="placa" aria-pressed="true">
+              <span class="no-n" aria-hidden="true">01</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-01.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 1: " data-en="World 1: ">Mundo 1: </span></span><span data-pt="Caixa de tipos" data-en="Type Case">Caixa de tipos</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="1" style="--x:12.50%;--y:51.50%;--i:1;--cx:72.82%;--cy:8.56%">
+            
+            <button type="button" class="no" data-mundo="2" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">02</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-02.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 2: " data-en="World 2: ">Mundo 2: </span></span><span data-pt="Composição" data-en="Composing">Composição</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="1" style="--x:12.50%;--y:78.50%;--i:2;--cx:50.00%;--cy:18.00%">
+            
+            <button type="button" class="no" data-mundo="3" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">03</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-03.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 3: " data-en="World 3: ">Mundo 3: </span></span><span data-pt="Prova" data-en="Proof">Prova</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="2" style="--x:37.50%;--y:24.50%;--i:3;--cx:27.18%;--cy:33.56%">
+            <p class="no-ato"><span data-pt="Ato 2 · Linha" data-en="Act 2 · Line">Ato 2 · Linha</span></p>
+            <button type="button" class="no" data-mundo="4" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">04</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-04.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 4: " data-en="World 4: ">Mundo 4: </span></span><span data-pt="Peso" data-en="Weight">Peso</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="2" style="--x:37.50%;--y:51.50%;--i:4;--cx:72.82%;--cy:33.56%">
+            
+            <button type="button" class="no" data-mundo="5" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">05</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-05.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 5: " data-en="World 5: ">Mundo 5: </span></span><span data-pt="Triagem" data-en="Sorting">Triagem</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="2" style="--x:37.50%;--y:78.50%;--i:5;--cx:50.00%;--cy:43.00%">
+            
+            <button type="button" class="no" data-mundo="6" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">06</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-06.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 6: " data-en="World 6: ">Mundo 6: </span></span><span data-pt="Humor" data-en="Mood">Humor</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="3" style="--x:62.50%;--y:24.50%;--i:6;--cx:27.18%;--cy:58.56%">
+            <p class="no-ato"><span data-pt="Ato 3 · Página" data-en="Act 3 · Page">Ato 3 · Página</span></p>
+            <button type="button" class="no" data-mundo="7" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">07</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-07.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 7: " data-en="World 7: ">Mundo 7: </span></span><span data-pt="Nomes" data-en="Names">Nomes</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="3" style="--x:62.50%;--y:51.50%;--i:7;--cx:72.82%;--cy:58.56%">
+            
+            <button type="button" class="no" data-mundo="8" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">08</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-08.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 8: " data-en="World 8: ">Mundo 8: </span></span><span data-pt="Gavetas" data-en="Drawers">Gavetas</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="3" style="--x:62.50%;--y:78.50%;--i:8;--cx:50.00%;--cy:68.00%">
+            
+            <button type="button" class="no" data-mundo="9" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">09</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-09.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 9: " data-en="World 9: ">Mundo 9: </span></span><span data-pt="Vizinhos" data-en="Neighbors">Vizinhos</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="4" style="--x:87.50%;--y:24.50%;--i:9;--cx:27.18%;--cy:83.56%">
+            <p class="no-ato"><span data-pt="Ato 4 · Edição" data-en="Act 4 · Edition">Ato 4 · Edição</span></p>
+            <button type="button" class="no" data-mundo="10" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">10</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-10.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 10: " data-en="World 10: ">Mundo 10: </span></span><span data-pt="Máscaras" data-en="Masks">Máscaras</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="4" style="--x:87.50%;--y:51.50%;--i:10;--cx:72.82%;--cy:83.56%">
+            
+            <button type="button" class="no" data-mundo="11" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">11</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-11.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 11: " data-en="World 11: ">Mundo 11: </span></span><span data-pt="Margens" data-en="Margins">Margens</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="4" style="--x:87.50%;--y:78.50%;--i:11;--cx:50.00%;--cy:93.00%">
+            
+            <button type="button" class="no" data-mundo="12" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">12</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-12.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 12: " data-en="World 12: ">Mundo 12: </span></span><span data-pt="Primeira página" data-en="Front Page">Primeira página</span></span>
+            </button>
+          </li>
+          </ol>
+        </div>
+        <div class="placa" id="placa" aria-live="polite">
+          <div class="placa-guia" aria-hidden="true"><div class="guia"><svg viewBox="0 0 500 552" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><image href="img/arte/guia.webp" width="500" height="552" preserveAspectRatio="none"/></svg></div><p class="balao"><span data-balao>01</span> / 12</p></div>
+          
+          <article class="m-det" id="mundo-01" data-mundo="1" aria-labelledby="mt-1">
+            <p class="m-ato"><span data-pt="Ato 1 · Letra" data-en="Act 1 · Letter">Ato 1 · Letra</span></p>
+            <h3 id="mt-1"><span class="m-num"><span data-pt="Mundo 01" data-en="World 01">Mundo 01</span></span> <span data-pt="Caixa de tipos" data-en="Type Case">Caixa de tipos</span></h3>
+            <p class="m-comp" data-pt="Texto como dado, codificação, acentos, emoji, maiúsculas e expressões regulares (regex)" data-en="Text as data, encoding, accents, emoji, uppercase and regular expressions (regex)">Texto como dado, codificação, acentos, emoji, maiúsculas e expressões regulares (regex)</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Recuperar cartas com letras quebradas." data-en="Rescue letters with broken characters.">Recuperar cartas com letras quebradas.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Preservar o original e testar a regra em casos estranhos." data-en="Preserve the original and test the rule on odd cases.">Preservar o original e testar a regra em casos estranhos.</span></p>
+          </article>
+          <article class="m-det" id="mundo-02" data-mundo="2" aria-labelledby="mt-2">
+            <p class="m-ato"><span data-pt="Ato 1 · Letra" data-en="Act 1 · Letter">Ato 1 · Letra</span></p>
+            <h3 id="mt-2"><span class="m-num"><span data-pt="Mundo 02" data-en="World 02">Mundo 02</span></span> <span data-pt="Composição" data-en="Composing">Composição</span></h3>
+            <p class="m-comp" data-pt="Tokenização por palavra e por pedaço (BPE), frases, stopwords, stemming e lematização" data-en="Word and subword tokenization (BPE), sentences, stopwords, stemming and lemmatization">Tokenização por palavra e por pedaço (BPE), frases, stopwords, stemming e lematização</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Descobrir que limpeza estragou o sentido." data-en="Find out which cleaning step ruined the meaning.">Descobrir que limpeza estragou o sentido.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Explicar com exemplo o que cada etapa apaga." data-en="Explain with an example what each step erases.">Explicar com exemplo o que cada etapa apaga.</span></p>
+          </article>
+          <article class="m-det" id="mundo-03" data-mundo="3" aria-labelledby="mt-3">
+            <p class="m-ato"><span data-pt="Ato 1 · Letra" data-en="Act 1 · Letter">Ato 1 · Letra</span></p>
+            <h3 id="mt-3"><span class="m-num"><span data-pt="Mundo 03" data-en="World 03">Mundo 03</span></span> <span data-pt="Prova" data-en="Proof">Prova</span></h3>
+            <p class="m-comp" data-pt="Contagem, frequência, n-gramas, bag of words, nuvem de palavras e seus limites" data-en="Counts, frequency, n-grams, bag of words, word clouds and their limits">Contagem, frequência, n-gramas, bag of words, nuvem de palavras e seus limites</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Achar as reclamações que se repetem." data-en="Find the complaints that keep coming back.">Achar as reclamações que se repetem.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Comparar contagens levando em conta o tamanho do texto." data-en="Compare counts taking text length into account.">Comparar contagens levando em conta o tamanho do texto.</span></p>
+          </article>
+          <article class="m-det" id="mundo-04" data-mundo="4" aria-labelledby="mt-4">
+            <p class="m-ato"><span data-pt="Ato 2 · Linha" data-en="Act 2 · Line">Ato 2 · Linha</span></p>
+            <h3 id="mt-4"><span class="m-num"><span data-pt="Mundo 04" data-en="World 04">Mundo 04</span></span> <span data-pt="Peso" data-en="Weight">Peso</span></h3>
+            <p class="m-comp" data-pt="TF-IDF, similaridade de cosseno, busca por palavras e palavras-chave" data-en="TF-IDF, cosine similarity, word search and keywords">TF-IDF, similaridade de cosseno, busca por palavras e palavras-chave</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Encontrar cartas parecidas com a de hoje." data-en="Find letters similar to today’s.">Encontrar cartas parecidas com a de hoje.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Fazer um cálculo pequeno à mão e conferir no código." data-en="Do a small calculation by hand and check it in code.">Fazer um cálculo pequeno à mão e conferir no código.</span></p>
+          </article>
+          <article class="m-det" id="mundo-05" data-mundo="5" aria-labelledby="mt-5">
+            <p class="m-ato"><span data-pt="Ato 2 · Linha" data-en="Act 2 · Line">Ato 2 · Linha</span></p>
+            <h3 id="mt-5"><span class="m-num"><span data-pt="Mundo 05" data-en="World 05">Mundo 05</span></span> <span data-pt="Triagem" data-en="Sorting">Triagem</span></h3>
+            <p class="m-comp" data-pt="Naive Bayes, regressão logística, SVM linear, treino e teste, precisão, revocação e F1" data-en="Naive Bayes, logistic regression, linear SVM, train and test, precision, recall and F1">Naive Bayes, regressão logística, SVM linear, treino e teste, precisão, revocação e F1</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Mandar cada carta para o setor certo." data-en="Send each letter to the right department.">Mandar cada carta para o setor certo.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Partir do método simples e priorizar o erro mais caro." data-en="Start from the simple method and prioritize the costliest mistake.">Partir do método simples e priorizar o erro mais caro.</span></p>
+          </article>
+          <article class="m-det" id="mundo-06" data-mundo="6" aria-labelledby="mt-6">
+            <p class="m-ato"><span data-pt="Ato 2 · Linha" data-en="Act 2 · Line">Ato 2 · Linha</span></p>
+            <h3 id="mt-6"><span class="m-num"><span data-pt="Mundo 06" data-en="World 06">Mundo 06</span></span> <span data-pt="Humor" data-en="Mood">Humor</span></h3>
+            <p class="m-comp" data-pt="Análise de sentimento com dicionário e com modelo, negação, ironia, nota e texto que discordam" data-en="Sentiment analysis with a lexicon and with a model, negation, irony, ratings that disagree with the text">Análise de sentimento com dicionário e com modelo, negação, ironia, nota e texto que discordam</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Medir a satisfação sem cair no “não gostei”." data-en="Measure satisfaction without tripping on “did not like”.">Medir a satisfação sem cair no “não gostei”.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Tratar a negação e declarar a ironia como limite." data-en="Handle negation and state irony as a limit.">Tratar a negação e declarar a ironia como limite.</span></p>
+          </article>
+          <article class="m-det" id="mundo-07" data-mundo="7" aria-labelledby="mt-7">
+            <p class="m-ato"><span data-pt="Ato 3 · Página" data-en="Act 3 · Page">Ato 3 · Página</span></p>
+            <h3 id="mt-7"><span class="m-num"><span data-pt="Mundo 07" data-en="World 07">Mundo 07</span></span> <span data-pt="Nomes" data-en="Names">Nomes</span></h3>
+            <p class="m-comp" data-pt="Reconhecimento de entidades (NER), regras, padrões, relações simples e anonimização" data-en="Named entity recognition (NER), rules, patterns, simple relations and anonymization">Reconhecimento de entidades (NER), regras, padrões, relações simples e anonimização</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Tirar dados pessoais antes de publicar as cartas." data-en="Remove personal data before publishing the letters.">Tirar dados pessoais antes de publicar as cartas.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Procurar de propósito as falhas da anonimização." data-en="Look for anonymization failures on purpose.">Procurar de propósito as falhas da anonimização.</span></p>
+          </article>
+          <article class="m-det" id="mundo-08" data-mundo="8" aria-labelledby="mt-8">
+            <p class="m-ato"><span data-pt="Ato 3 · Página" data-en="Act 3 · Page">Ato 3 · Página</span></p>
+            <h3 id="mt-8"><span class="m-num"><span data-pt="Mundo 08" data-en="World 08">Mundo 08</span></span> <span data-pt="Gavetas" data-en="Drawers">Gavetas</span></h3>
+            <p class="m-comp" data-pt="Temas com LDA e NMF, agrupamento, número de temas e nome dado por pessoas" data-en="Topics with LDA and NMF, clustering, number of topics and names given by people">Temas com LDA e NMF, agrupamento, número de temas e nome dado por pessoas</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Organizar cinco anos de cartas." data-en="Organize five years of letters.">Organizar cinco anos de cartas.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Conferir o tema em textos lidos, não só em palavras." data-en="Check a topic in texts you read, not only in its words.">Conferir o tema em textos lidos, não só em palavras.</span></p>
+          </article>
+          <article class="m-det" id="mundo-09" data-mundo="9" aria-labelledby="mt-9">
+            <p class="m-ato"><span data-pt="Ato 3 · Página" data-en="Act 3 · Page">Ato 3 · Página</span></p>
+            <h3 id="mt-9"><span class="m-num"><span data-pt="Mundo 09" data-en="World 09">Mundo 09</span></span> <span data-pt="Vizinhos" data-en="Neighbors">Vizinhos</span></h3>
+            <p class="m-comp" data-pt="Word2Vec, GloVe, FastText, vetores de frase, contexto, analogias e viés" data-en="Word2Vec, GloVe, FastText, sentence vectors, context, analogies and bias">Word2Vec, GloVe, FastText, vetores de frase, contexto, analogias e viés</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Descobrir por que “banco” tem dois vizinhos tão diferentes." data-en="Find out why “bank” has two such different neighbors.">Descobrir por que “banco” tem dois vizinhos tão diferentes.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Explicar o limite de um só vetor por palavra." data-en="Explain the limit of a single vector per word.">Explicar o limite de um só vetor por palavra.</span></p>
+          </article>
+          <article class="m-det" id="mundo-10" data-mundo="10" aria-labelledby="mt-10">
+            <p class="m-ato"><span data-pt="Ato 4 · Edição" data-en="Act 4 · Edition">Ato 4 · Edição</span></p>
+            <h3 id="mt-10"><span class="m-num"><span data-pt="Mundo 10" data-en="World 10">Mundo 10</span></span> <span data-pt="Máscaras" data-en="Masks">Máscaras</span></h3>
+            <p class="m-comp" data-pt="BERT e BERTimbau, atenção em conceito, palavra mascarada, uso pronto, ajuste fino e custo" data-en="BERT and BERTimbau, attention as a concept, masked words, ready-made use, fine-tuning and cost">BERT e BERTimbau, atenção em conceito, palavra mascarada, uso pronto, ajuste fino e custo</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Decidir se o modelo grande vale a troca." data-en="Decide whether the big model is worth the switch.">Decidir se o modelo grande vale a troca.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Comparar o ganho com o TF-IDF, com tempo e memória." data-en="Compare the gain with TF-IDF, including time and memory.">Comparar o ganho com o TF-IDF, com tempo e memória.</span></p>
+          </article>
+          <article class="m-det" id="mundo-11" data-mundo="11" aria-labelledby="mt-11">
+            <p class="m-ato"><span data-pt="Ato 4 · Edição" data-en="Act 4 · Edition">Ato 4 · Edição</span></p>
+            <h3 id="mt-11"><span class="m-num"><span data-pt="Mundo 11" data-en="World 11">Mundo 11</span></span> <span data-pt="Margens" data-en="Margins">Margens</span></h3>
+            <p class="m-comp" data-pt="Rótulos, concordância, desbalanceamento, vazamento, variação regional, viés, privacidade e textos gerados por IA" data-en="Labels, agreement, imbalance, leakage, regional variation, bias, privacy and AI-generated text">Rótulos, concordância, desbalanceamento, vazamento, variação regional, viés, privacidade e textos gerados por IA</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Descobrir por que o classificador trata mal um bairro." data-en="Find out why the classifier treats one neighborhood badly.">Descobrir por que o classificador trata mal um bairro.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Abrir o resultado por grupo e propor uma correção." data-en="Break the result down by group and propose a fix.">Abrir o resultado por grupo e propor uma correção.</span></p>
+          </article>
+          <article class="m-det" id="mundo-12" data-mundo="12" aria-labelledby="mt-12">
+            <p class="m-ato"><span data-pt="Ato 4 · Edição" data-en="Act 4 · Edition">Ato 4 · Edição</span></p>
+            <h3 id="mt-12"><span class="m-num"><span data-pt="Mundo 12" data-en="World 12">Mundo 12</span></span> <span data-pt="Primeira página" data-en="Front Page">Primeira página</span></h3>
+            <p class="m-comp" data-pt="Projeto final: de textos brutos a uma decisão" data-en="Final project: from raw text to a decision">Projeto final: de textos brutos a uma decisão</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Publicar a edição que responde à cidade." data-en="Publish the edition that answers the city.">Publicar a edição que responde à cidade.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Entregar um processo que outra pessoa consegue repetir, com erros lidos e limites claros." data-en="Deliver a process someone else can repeat, with mistakes read and limits stated.">Entregar um processo que outra pessoa consegue repetir, com erros lidos e limites claros.</span></p>
+          </article>
+          <div class="placa-nav">
+            <button type="button" class="btn" data-passo="-1"><span data-pt="← Anterior" data-en="← Previous">← Anterior</span></button>
+            <button type="button" class="btn primario" data-passo="1"><span data-pt="Próximo →" data-en="Next →">Próximo →</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="missao" class="faixa f2">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V56 H1440 V80Z"/></svg>
+    <div class="wrap">
+      <h2><small><span data-pt="Ciclo de jogo" data-en="Game loop">Ciclo de jogo</span></small><span data-pt="Como funciona uma missão" data-en="How a mission works">Como funciona uma missão</span></h2>
+      <div class="ciclo-wrap"><svg class="ciclo-linha" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M10.0 30 30.0 70 50.0 30 70.0 70 90.0 30"/></svg><ol class="ciclo" style="--passos:5"><li class="revela"><span class="c-n">01</span><b data-pt="Ler" data-en="Read">Ler</b><span data-pt="Dez textos de verdade, antes de programar." data-en="Ten real texts, before coding.">Dez textos de verdade, antes de programar.</span></li><li class="revela"><span class="c-n">02</span><b data-pt="Prever" data-en="Predict">Prever</b><span data-pt="O que o método simples vai errar." data-en="What the simple method will get wrong.">O que o método simples vai errar.</span></li><li class="revela"><span class="c-n">03</span><b data-pt="Preparar" data-en="Prepare">Preparar</b><span data-pt="Limpar, representar ou classificar." data-en="Clean, represent or classify.">Limpar, representar ou classificar.</span></li><li class="revela"><span class="c-n">04</span><b data-pt="Medir" data-en="Measure">Medir</b><span data-pt="E abrir a gaveta dos erros." data-en="And open the drawer of mistakes.">E abrir a gaveta dos erros.</span></li><li class="revela"><span class="c-n">05</span><b data-pt="Mudar" data-en="Change">Mudar</b><span data-pt="Uma coisa por vez, e anotar o que se perdeu." data-en="One thing at a time, and note what was lost.">Uma coisa por vez, e anotar o que se perdeu.</span></li></ol></div>
+
+      <div class="pg pg-rodadas" id="jogar" data-pergunta="rodadas">
+        <div class="pg-topo">
+          <p class="demo-tag"><span data-pt="Experimente uma missão" data-en="Try a mission">Experimente uma missão</span></p>
+          <h3 data-pt="A carta que virou elogio" data-en="The letter that became a compliment">A carta que virou elogio</h3>
+          <p class="pg-convite" data-pt="Uma reclamação foi parar na pilha dos elogios. Descubra em que etapa o sentido se perdeu." data-en="A complaint ended up in the compliments pile. Find the step where the meaning got lost.">Uma reclamação foi parar na pilha dos elogios. Descubra em que etapa o sentido se perdeu.</p>
+        </div>
+        <div class="pg-fala"><div class="pg-guia" aria-hidden="true"><svg viewBox="0 0 500 552" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><image href="img/arte/guia.webp" width="500" height="552" preserveAspectRatio="none"/></svg></div><div class="pg-balao"><div role="status" data-certo-pt="Boa! Olhe a bancada." data-certo-en="Nice! Look at the bench." data-errado-pt="Ainda não. Leia o motivo e tente outra." data-errado-en="Not yet. Read why and try another." data-acabou-pt="Pronto: agora a carta diz o que a cliente disse." data-acabou-en="Done: now the letter says what the customer said."><p data-fala><span data-pt="Eu repeti ou entendi?" data-en="Did I repeat it or understand it?">Eu repeti ou entendi?</span></p><p class="so-leitor" data-fala-motivo><span data-pt="" data-en=""></span></p></div></div></div>
+        <div class="pg-rodada" data-rodada="1">
+          <div class="pg-tela">
+            <p class="pg-aviso"><span data-pt="Bancada da Dona Caixa-Alta" data-en="Dona Caixa-Alta’s bench">Bancada da Dona Caixa-Alta</span></p>
+            <div class="pg-arte" aria-hidden="true"><div class="pg-antes"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><rect width="360" height="300" fill="#fffdf6"/><text x="20" y="34" data-pt="A carta, em peças" data-en="The letter, in pieces" text-anchor="start" font-family="inherit" font-weight="700" font-size="18" fill="#1e1a18" >A carta, em peças</text><g class="so-pt"><rect x="20" y="54" width="45.8" height="36" rx="3" fill="#fffdf6" stroke="#1e1a18" stroke-width="2.2"/><text x="42.9" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >não</text><rect x="73.8" y="54" width="74.6" height="36" rx="3" fill="#fffdf6" stroke="#1e1a18" stroke-width="2.2"/><text x="111.1" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >gostei</text><rect x="156.39999999999998" y="54" width="36.2" height="36" rx="3" fill="#fffdf6" stroke="#1e1a18" stroke-width="2.2"/><text x="174.49999999999997" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >do</text><rect x="200.59999999999997" y="54" width="122.6" height="36" rx="3" fill="#fffdf6" stroke="#1e1a18" stroke-width="2.2"/><text x="261.9" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >atendimento</text></g><g class="so-en"><rect x="20" y="54" width="26.6" height="36" rx="3" fill="#fffdf6" stroke="#1e1a18" stroke-width="2.2"/><text x="33.3" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >i</text><rect x="54.6" y="54" width="45.8" height="36" rx="3" fill="#fffdf6" stroke="#1e1a18" stroke-width="2.2"/><text x="77.5" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >did</text><rect x="108.4" y="54" width="45.8" height="36" rx="3" fill="#fffdf6" stroke="#1e1a18" stroke-width="2.2"/><text x="131.3" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >not</text><rect x="162.2" y="54" width="55.4" height="36" rx="3" fill="#fffdf6" stroke="#1e1a18" stroke-width="2.2"/><text x="189.89999999999998" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >like</text><rect x="225.6" y="54" width="45.8" height="36" rx="3" fill="#fffdf6" stroke="#1e1a18" stroke-width="2.2"/><text x="248.5" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >the</text><rect x="20" y="100" width="84.2" height="36" rx="3" fill="#fffdf6" stroke="#1e1a18" stroke-width="2.2"/><text x="62.1" y="124" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >service</text></g><text x="20" y="182" data-pt="Lista de stopwords:" data-en="Stopword list:" text-anchor="start" font-family="inherit" font-weight="700" font-size="16" fill="#1e1a18" >Lista de stopwords:</text><text x="20" y="210" data-pt="a, de, do, e, não, o, para, que" data-en="a, and, did, i, not, of, the, to" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="600" font-size="15.5" fill="#a3211c" >a, de, do, e, não, o, para, que</text><text x="20" y="254" data-pt="Tudo o que está na lista sai." data-en="Everything on the list goes." text-anchor="start" font-family="inherit" font-weight="400" font-size="16" fill="#1e1a18" >Tudo o que está na lista sai.</text></svg></div><div class="pg-depois"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><rect width="360" height="300" fill="#fffdf6"/><text x="20" y="34" data-pt="Depois da limpeza" data-en="After cleaning" text-anchor="start" font-family="inherit" font-weight="700" font-size="18" fill="#1e1a18" >Depois da limpeza</text><g class="so-pt"><rect x="20" y="54" width="45.8" height="36" rx="3" fill="#fffdf6" stroke="#a3211c" stroke-width="2.2" stroke-dasharray="5 4"/><text x="42.9" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#a3211c" text-decoration="line-through">não</text><rect x="73.8" y="54" width="74.6" height="36" rx="3" fill="#fffdf6" stroke="#1e1a18" stroke-width="2.2"/><text x="111.1" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >gostei</text><rect x="156.39999999999998" y="54" width="36.2" height="36" rx="3" fill="#fffdf6" stroke="#a3211c" stroke-width="2.2" stroke-dasharray="5 4"/><text x="174.49999999999997" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#a3211c" text-decoration="line-through">do</text><rect x="200.59999999999997" y="54" width="122.6" height="36" rx="3" fill="#fffdf6" stroke="#1e1a18" stroke-width="2.2"/><text x="261.9" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >atendimento</text></g><g class="so-en"><rect x="20" y="54" width="26.6" height="36" rx="3" fill="#fffdf6" stroke="#a3211c" stroke-width="2.2" stroke-dasharray="5 4"/><text x="33.3" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#a3211c" text-decoration="line-through">i</text><rect x="54.6" y="54" width="45.8" height="36" rx="3" fill="#fffdf6" stroke="#a3211c" stroke-width="2.2" stroke-dasharray="5 4"/><text x="77.5" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#a3211c" text-decoration="line-through">did</text><rect x="108.4" y="54" width="45.8" height="36" rx="3" fill="#fffdf6" stroke="#a3211c" stroke-width="2.2" stroke-dasharray="5 4"/><text x="131.3" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#a3211c" text-decoration="line-through">not</text><rect x="162.2" y="54" width="55.4" height="36" rx="3" fill="#fffdf6" stroke="#1e1a18" stroke-width="2.2"/><text x="189.89999999999998" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >like</text><rect x="225.6" y="54" width="45.8" height="36" rx="3" fill="#fffdf6" stroke="#a3211c" stroke-width="2.2" stroke-dasharray="5 4"/><text x="248.5" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#a3211c" text-decoration="line-through">the</text><rect x="20" y="100" width="84.2" height="36" rx="3" fill="#fffdf6" stroke="#1e1a18" stroke-width="2.2"/><text x="62.1" y="124" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >service</text></g><text x="20" y="190" data-pt="Sobrou:" data-en="What is left:" text-anchor="start" font-family="inherit" font-weight="700" font-size="16" fill="#1e1a18" >Sobrou:</text><g class="so-pt"><rect x="20" y="204" width="74.6" height="36" rx="3" fill="#fffdf6" stroke="#1e1a18" stroke-width="2.2"/><text x="57.3" y="228" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >gostei</text><rect x="102.6" y="204" width="122.6" height="36" rx="3" fill="#fffdf6" stroke="#1e1a18" stroke-width="2.2"/><text x="163.89999999999998" y="228" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >atendimento</text></g><g class="so-en"><rect x="20" y="204" width="55.4" height="36" rx="3" fill="#fffdf6" stroke="#1e1a18" stroke-width="2.2"/><text x="47.7" y="228" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >like</text><rect x="83.4" y="204" width="84.2" height="36" rx="3" fill="#fffdf6" stroke="#1e1a18" stroke-width="2.2"/><text x="125.5" y="228" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >service</text></g><text x="20" y="274" data-pt="Parece um elogio." data-en="It looks like a compliment." text-anchor="start" font-family="inherit" font-weight="700" font-size="16" fill="#a3211c" >Parece um elogio.</text></svg></div></div>
+            <div class="pg-situacao"><p class="pg-antes" data-pt="A frase: “Não gostei do atendimento.” O código passa tudo para minúsculas, tira a pontuação e remove as stopwords." data-en="The sentence: “I did not like the service.” The code makes it lowercase, strips punctuation and removes the stopwords.">A frase: “Não gostei do atendimento.” O código passa tudo para minúsculas, tira a pontuação e remove as stopwords.</p><p class="pg-depois" data-pt="A palavra “não” estava na lista de stopwords. Ela foi embora junto com “do”." data-en="The word “not” was on the stopword list. It left along with “I”, “did” and “the”.">A palavra “não” estava na lista de stopwords. Ela foi embora junto com “do”.</p></div>
+          </div>
+          <div class="pg-escolha">
+            <h4 tabindex="-1"><span class="pg-conta"><span data-pt="Etapa 1 de 3" data-en="Step 1 of 3">Etapa 1 de 3</span></span> <span data-pt="O que sobra da frase no fim?" data-en="What is left of the sentence at the end?">O que sobra da frase no fim?</span></h4>
+            <ul class="pg-ops">
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="Seria o ideal. Mas confira a lista de stopwords: “não” está nela." data-diz-en="That would be ideal. But check the stopword list: “not” is on it."><span data-pt="não gostei atendimento" data-en="not like service">não gostei atendimento</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Seria o ideal. Mas confira a lista de stopwords: “não” está nela." data-en="That would be ideal. But check the stopword list: “not” is on it.">Seria o ideal. Mas confira a lista de stopwords: “não” está nela.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="1" data-diz-pt="Isso. Sobrou um elogio." data-diz-en="That’s it. What’s left is a compliment."><span data-pt="gostei atendimento" data-en="like service">gostei atendimento</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Isso. Sobrou um elogio." data-en="That’s it. What’s left is a compliment.">Isso. Sobrou um elogio.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="“Atendimento” não é uma palavra tão frequente. Ela fica." data-diz-en="“Service” is not such a frequent word. It stays."><span data-pt="não gostei" data-en="not like">não gostei</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="“Atendimento” não é uma palavra tão frequente. Ela fica." data-en="“Service” is not such a frequent word. It stays.">“Atendimento” não é uma palavra tão frequente. Ela fica.</span></span></button></li>
+            </ul>
+            <button type="button" class="btn primario" data-segue hidden><span data-pt="Continuar" data-en="Continue">Continuar</span></button>
+          </div>
+        </div>
+        <div class="pg-rodada" data-rodada="2" hidden>
+          <div class="pg-tela">
+            <p class="pg-aviso"><span data-pt="Bancada da Dona Caixa-Alta" data-en="Dona Caixa-Alta’s bench">Bancada da Dona Caixa-Alta</span></p>
+            <div class="pg-arte" aria-hidden="true"><div class="pg-antes"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><rect width="360" height="300" fill="#fffdf6"/><text x="20" y="34" data-pt="O que o modelo recebe" data-en="What the model receives" text-anchor="start" font-family="inherit" font-weight="700" font-size="18" fill="#1e1a18" >O que o modelo recebe</text><g class="so-pt"><rect x="20" y="54" width="74.6" height="36" rx="3" fill="#fffdf6" stroke="#1e1a18" stroke-width="2.2"/><text x="57.3" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >gostei</text><rect x="102.6" y="54" width="122.6" height="36" rx="3" fill="#fffdf6" stroke="#1e1a18" stroke-width="2.2"/><text x="163.89999999999998" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >atendimento</text></g><g class="so-en"><rect x="20" y="54" width="55.4" height="36" rx="3" fill="#fffdf6" stroke="#1e1a18" stroke-width="2.2"/><text x="47.7" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >like</text><rect x="83.4" y="54" width="84.2" height="36" rx="3" fill="#fffdf6" stroke="#1e1a18" stroke-width="2.2"/><text x="125.5" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >service</text></g><path d="M180 104v26m-9 -9l9 9l9 -9" fill="none" stroke="#1e1a18" stroke-width="3.4"/><rect x="60" y="142" width="240" height="50" rx="4" fill="#3a2c22" /><text x="180" y="173" data-pt="Modelo de sentimento" data-en="Sentiment model" text-anchor="middle" font-family="inherit" font-weight="700" font-size="17" fill="#fff" >Modelo de sentimento</text><path d="M180 200v26m-9 -9l9 9l9 -9" fill="none" stroke="#1e1a18" stroke-width="3.4"/><text x="180" y="260" data-pt="“elogio”" data-en="“compliment”" text-anchor="middle" font-family="inherit" font-weight="700" font-size="22" fill="#a3211c" >“elogio”</text></svg></div><div class="pg-depois"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><rect width="360" height="300" fill="#fffdf6"/><text x="20" y="34" data-pt="A lista de stopwords, corrigida" data-en="The stopword list, fixed" text-anchor="start" font-family="inherit" font-weight="700" font-size="18" fill="#1e1a18" >A lista de stopwords, corrigida</text><text x="20" y="72" data-pt="a, de, do, e, o, para, que" data-en="a, and, did, i, of, the, to" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="600" font-size="15.5" fill="#1e1a18" >a, de, do, e, o, para, que</text><text x="20" y="110" data-pt="“não” saiu da lista e fica na frase:" data-en="“not” left the list and stays here:" text-anchor="start" font-family="inherit" font-weight="700" font-size="16" fill="#1e1a18" >“não” saiu da lista e fica na frase:</text><g class="so-pt"><rect x="20" y="126" width="45.8" height="36" rx="3" fill="#fffdf6" stroke="#a3211c" stroke-width="2.2"/><text x="42.9" y="150" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#a3211c" >não</text><rect x="73.8" y="126" width="74.6" height="36" rx="3" fill="#fffdf6" stroke="#1e1a18" stroke-width="2.2"/><text x="111.1" y="150" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >gostei</text><rect x="156.39999999999998" y="126" width="122.6" height="36" rx="3" fill="#fffdf6" stroke="#1e1a18" stroke-width="2.2"/><text x="217.7" y="150" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >atendimento</text></g><g class="so-en"><rect x="20" y="126" width="45.8" height="36" rx="3" fill="#fffdf6" stroke="#a3211c" stroke-width="2.2"/><text x="42.9" y="150" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#a3211c" >not</text><rect x="73.8" y="126" width="55.4" height="36" rx="3" fill="#fffdf6" stroke="#1e1a18" stroke-width="2.2"/><text x="101.5" y="150" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >like</text><rect x="137.2" y="126" width="84.2" height="36" rx="3" fill="#fffdf6" stroke="#1e1a18" stroke-width="2.2"/><text x="179.29999999999998" y="150" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >service</text></g><text x="20" y="214" data-pt="Outras que mudam o sentido:" data-en="Others that change the meaning:" text-anchor="start" font-family="inherit" font-weight="400" font-size="16" fill="#1e1a18" >Outras que mudam o sentido:</text><text x="20" y="242" data-pt="nem, sem, nunca" data-en="nor, without, never" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#a3211c" >nem, sem, nunca</text></svg></div></div>
+            <div class="pg-situacao"><p class="pg-antes" data-pt="O painel recebeu “gostei atendimento” e marcou como elogio. Alguém sugere comprar um modelo melhor." data-en="The dashboard received “like service” and filed it as a compliment. Someone suggests buying a better model.">O painel recebeu “gostei atendimento” e marcou como elogio. Alguém sugere comprar um modelo melhor.</p><p class="pg-depois" data-pt="Nenhum modelo consegue usar uma palavra que foi apagada antes dele. O conserto fica na preparação." data-en="No model can use a word that was erased before it. The fix belongs in the preparation.">Nenhum modelo consegue usar uma palavra que foi apagada antes dele. O conserto fica na preparação.</p></div>
+          </div>
+          <div class="pg-escolha">
+            <h4 tabindex="-1"><span class="pg-conta"><span data-pt="Etapa 2 de 3" data-en="Step 2 of 3">Etapa 2 de 3</span></span> <span data-pt="Onde está o conserto?" data-en="Where is the fix?">Onde está o conserto?</span></h4>
+            <ul class="pg-ops">
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="Ele receberia as mesmas duas palavras. Como saberia do “não”?" data-diz-en="It would receive the same two words. How would it know about the “not”?"><span data-pt="Trocar por um modelo maior" data-en="Switch to a bigger model">Trocar por um modelo maior</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Ele receberia as mesmas duas palavras. Como saberia do “não”?" data-en="It would receive the same two words. How would it know about the “not”?">Ele receberia as mesmas duas palavras. Como saberia do “não”?</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="Todas passariam pela mesma limpeza e perderiam o “não”." data-diz-en="They would all go through the same cleaning and lose the “not”."><span data-pt="Juntar mais cartas para treinar" data-en="Collect more letters for training">Juntar mais cartas para treinar</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Todas passariam pela mesma limpeza e perderiam o “não”." data-en="They would all go through the same cleaning and lose the “not”.">Todas passariam pela mesma limpeza e perderiam o “não”.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="1" data-diz-pt="Isso. A limpeza é uma decisão, e esta apagava o sentido." data-diz-en="That’s it. Cleaning is a decision, and this one erased the meaning."><span data-pt="Tirar “não” da lista de stopwords" data-en="Take “not” off the stopword list">Tirar “não” da lista de stopwords</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Isso. A limpeza é uma decisão, e esta apagava o sentido." data-en="That’s it. Cleaning is a decision, and this one erased the meaning.">Isso. A limpeza é uma decisão, e esta apagava o sentido.</span></span></button></li>
+            </ul>
+            <button type="button" class="btn primario" data-segue hidden><span data-pt="Continuar" data-en="Continue">Continuar</span></button>
+          </div>
+        </div>
+        <div class="pg-rodada" data-rodada="3" hidden>
+          <div class="pg-tela">
+            <p class="pg-aviso"><span data-pt="Bancada da Dona Caixa-Alta" data-en="Dona Caixa-Alta’s bench">Bancada da Dona Caixa-Alta</span></p>
+            <div class="pg-arte" aria-hidden="true"><div class="pg-antes"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><rect width="360" height="300" fill="#fffdf6"/><text x="20" y="34" data-pt="Contando palavra por palavra" data-en="Counting word by word" text-anchor="start" font-family="inherit" font-weight="700" font-size="18" fill="#1e1a18" >Contando palavra por palavra</text><g class="so-pt"><rect x="20" y="54" width="45.8" height="36" rx="3" fill="#fffdf6" stroke="#a3211c" stroke-width="2.2"/><text x="42.9" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#a3211c" >não</text><rect x="73.8" y="54" width="74.6" height="36" rx="3" fill="#fffdf6" stroke="#1e1a18" stroke-width="2.2"/><text x="111.1" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >gostei</text><rect x="156.39999999999998" y="54" width="122.6" height="36" rx="3" fill="#fffdf6" stroke="#1e1a18" stroke-width="2.2"/><text x="217.7" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >atendimento</text></g><g class="so-en"><rect x="20" y="54" width="45.8" height="36" rx="3" fill="#fffdf6" stroke="#a3211c" stroke-width="2.2"/><text x="42.9" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#a3211c" >not</text><rect x="73.8" y="54" width="55.4" height="36" rx="3" fill="#fffdf6" stroke="#1e1a18" stroke-width="2.2"/><text x="101.5" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >like</text><rect x="137.2" y="54" width="84.2" height="36" rx="3" fill="#fffdf6" stroke="#1e1a18" stroke-width="2.2"/><text x="179.29999999999998" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >service</text></g><text x="20" y="140" data-pt="não" data-en="not" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >não</text><text x="330" y="140" data-pt="1" data-en="1" text-anchor="end" font-family="inherit" font-weight="700" font-size="17" fill="#1e1a18" >1</text><path d="M20 149H330" stroke="#8a8074" stroke-width="1.3"/><text x="20" y="172" data-pt="gostei" data-en="like" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >gostei</text><text x="330" y="172" data-pt="1" data-en="1" text-anchor="end" font-family="inherit" font-weight="700" font-size="17" fill="#1e1a18" >1</text><path d="M20 181H330" stroke="#8a8074" stroke-width="1.3"/><text x="20" y="204" data-pt="atendimento" data-en="service" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >atendimento</text><text x="330" y="204" data-pt="1" data-en="1" text-anchor="end" font-family="inherit" font-weight="700" font-size="17" fill="#1e1a18" >1</text><path d="M20 213H330" stroke="#8a8074" stroke-width="1.3"/><text x="20" y="262" data-pt="Quem nega quem? A conta não diz." data-en="What negates what? The count can’t say." text-anchor="start" font-family="inherit" font-weight="700" font-size="15.5" fill="#a3211c" >Quem nega quem? A conta não diz.</text></svg></div><div class="pg-depois"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><rect width="360" height="300" fill="#fffdf6"/><text x="20" y="34" data-pt="Contando também os pares" data-en="Counting pairs too" text-anchor="start" font-family="inherit" font-weight="700" font-size="18" fill="#1e1a18" >Contando também os pares</text><g class="so-pt"><rect x="20" y="54" width="113.0" height="36" rx="3" fill="#3a2c22" /><text x="76.5" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#fff" >não gostei</text><rect x="141.0" y="54" width="189.79999999999998" height="36" rx="3" fill="#fffdf6" stroke="#1e1a18" stroke-width="2.2"/><text x="235.89999999999998" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >gostei atendimento</text></g><g class="so-en"><rect x="20" y="54" width="93.8" height="36" rx="3" fill="#3a2c22" /><text x="66.9" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#fff" >not like</text><rect x="121.8" y="54" width="132.2" height="36" rx="3" fill="#fffdf6" stroke="#1e1a18" stroke-width="2.2"/><text x="187.89999999999998" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >like service</text></g><text x="20" y="184" data-pt="não gostei" data-en="not like" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#a3211c" >não gostei</text><text x="330" y="184" data-pt="1" data-en="1" text-anchor="end" font-family="inherit" font-weight="700" font-size="17" fill="#a3211c" >1</text><path d="M20 193H330" stroke="#8a8074" stroke-width="1.3"/><text x="20" y="216" data-pt="gostei atendimento" data-en="like service" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#1e1a18" >gostei atendimento</text><text x="330" y="216" data-pt="1" data-en="1" text-anchor="end" font-family="inherit" font-weight="700" font-size="17" fill="#1e1a18" >1</text><path d="M20 225H330" stroke="#8a8074" stroke-width="1.3"/><text x="20" y="262" data-pt="Agora a reclamação aparece." data-en="Now the complaint shows up." text-anchor="start" font-family="inherit" font-weight="700" font-size="16" fill="#1e1a18" >Agora a reclamação aparece.</text></svg></div></div>
+            <div class="pg-situacao"><p class="pg-antes" data-pt="Agora “não” fica. Mas o modelo conta palavra por palavra: “não” em um lado, “gostei” no outro." data-en="Now “not” stays. But the model counts word by word: “not” on one side, “like” on the other.">Agora “não” fica. Mas o modelo conta palavra por palavra: “não” em um lado, “gostei” no outro.</p><p class="pg-depois" data-pt="O par “não gostei” virou uma peça só. Falta medir de novo nas frases com negação e ler os erros que ficaram." data-en="The pair “not like” became a single piece. What’s left is to measure again on sentences with negation and read the remaining mistakes.">O par “não gostei” virou uma peça só. Falta medir de novo nas frases com negação e ler os erros que ficaram.</p></div>
+          </div>
+          <div class="pg-escolha">
+            <h4 tabindex="-1"><span class="pg-conta"><span data-pt="Etapa 3 de 3" data-en="Step 3 of 3">Etapa 3 de 3</span></span> <span data-pt="Como fazer “não gostei” contar como uma coisa só?" data-en="How can “not like” count as one thing?">Como fazer “não gostei” contar como uma coisa só?</span></h4>
+            <ul class="pg-ops">
+              <li><button type="button" class="pg-op" data-certa="1" data-diz-pt="Isso. São os bigramas, um tipo de n-grama." data-diz-en="That’s it. These are bigrams, a kind of n-gram."><span data-pt="Contar também pares de palavras" data-en="Count pairs of words too">Contar também pares de palavras</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Isso. São os bigramas, um tipo de n-grama." data-en="That’s it. These are bigrams, a kind of n-gram.">Isso. São os bigramas, um tipo de n-grama.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="Você perderia outra palavra. E “não vi defeito, gostei” ficaria sem o elogio." data-diz-en="You would lose another word. And “not a single flaw, I like it” would lose its praise."><span data-pt="Apagar “gostei” quando houver “não”" data-en="Erase “like” whenever there is a “not”">Apagar “gostei” quando houver “não”</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Você perderia outra palavra. E “não vi defeito, gostei” ficaria sem o elogio." data-en="You would lose another word. And “not a single flaw, I like it” would lose its praise.">Você perderia outra palavra. E “não vi defeito, gostei” ficaria sem o elogio.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="Ele pesaria mais, mas continuaria separado do que está negando." data-diz-en="It would weigh more, but would still be apart from what it negates."><span data-pt="Contar cada “não” duas vezes" data-en="Count each “not” twice">Contar cada “não” duas vezes</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Ele pesaria mais, mas continuaria separado do que está negando." data-en="It would weigh more, but would still be apart from what it negates.">Ele pesaria mais, mas continuaria separado do que está negando.</span></span></button></li>
+            </ul>
+            <button type="button" class="btn primario" data-segue hidden><span data-pt="Continuar" data-en="Continue">Continuar</span></button>
+          </div>
+        </div>
+        <div class="pg-fim" data-fim hidden>
+            <div class="pg-amigo" aria-hidden="true"><svg viewBox="0 0 360 440" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/p-caixa.webp" width="360" height="440" preserveAspectRatio="none"/></svg></div>
+            
+            <h4 data-pt="Reclamação recuperada" data-en="Complaint recovered">Reclamação recuperada</h4>
+            <p data-pt="Você achou a palavra apagada, consertou a limpeza e juntou o par. No jogo, você também mede de novo e lê os erros que sobraram." data-en="You found the erased word, fixed the cleaning and joined the pair. In the game, you also measure again and read the mistakes that remain.">Você achou a palavra apagada, consertou a limpeza e juntou o par. No jogo, você também mede de novo e lê os erros que sobraram.</p>
+            <button type="button" class="btn contorno" data-denovo><span data-pt="Jogar de novo" data-en="Play again">Jogar de novo</span></button>
+          </div>
+        <noscript><p>Para jogar aqui, ligue o JavaScript do navegador.</p></noscript>
+      </div>
+      <details class="pg-mais"><summary><span data-pt="Como essa missão funciona no jogo" data-en="How this mission works in the game">Como essa missão funciona no jogo</span></summary>
+          <ol class="demo-linha">
+            <li><h4 data-pt="A situação" data-en="The situation">A situação</h4><p data-pt="Uma cliente escreveu: “Não gostei do atendimento.” O painel marcou como elogio. O código segue uma receita comum: letras minúsculas, sem pontuação e sem stopwords, que são as palavras muito frequentes." data-en="A customer wrote: “I did not like the service.” The dashboard filed it as a compliment. The code follows a common recipe: lowercase, no punctuation and no stopwords, which are the very frequent words.">Uma cliente escreveu: “Não gostei do atendimento.” O painel marcou como elogio. O código segue uma receita comum: letras minúsculas, sem pontuação e sem stopwords, que são as palavras muito frequentes.</p></li>
+            <li><h4 data-pt="O que você faz" data-en="What you do">O que você faz</h4><p data-pt="Você prevê o que sobra da frase em cada etapa, abre a mesa, acha a palavra perdida e muda a preparação." data-en="You predict what is left of the sentence at each step, open the bench, find the lost word and change the preparation.">Você prevê o que sobra da frase em cada etapa, abre a mesa, acha a palavra perdida e muda a preparação.</p></li>
+            <li class="ok"><h4 data-pt="Como sabe que acertou" data-en="How you know you got it">Como sabe que acertou</h4><p data-pt="As frases com negação melhoram sem piorar as outras, e você explica por que uma receita pronta de limpeza é uma decisão." data-en="Sentences with negation improve without hurting the others, and you explain why a ready-made cleaning recipe is a decision.">As frases com negação melhoram sem piorar as outras, e você explica por que uma receita pronta de limpeza é uma decisão.</p></li>
+            <li><h4 data-pt="E se mudar?" data-en="What if it changes?">E se mudar?</h4><p data-pt="Outro classificador acerta quase tudo, até textos sem opinião nenhuma. Mexer nas stopwords não ajuda: cada carta traz o nome do setor no rodapé, e o modelo aprendeu a ler o rodapé. A resposta vazou para dentro da pergunta." data-en="Another classifier gets almost everything right, even texts with no opinion at all. Changing the stopwords won’t help: every letter has the department’s name in its footer, and the model learned to read the footer. The answer leaked into the question.">Outro classificador acerta quase tudo, até textos sem opinião nenhuma. Mexer nas stopwords não ajuda: cada carta traz o nome do setor no rodapé, e o modelo aprendeu a ler o rodapé. A resposta vazou para dentro da pergunta.</p></li>
+          </ol>
+      </details>
+    </div>
+  </section>
+
+  <section id="personagens" class="faixa f0">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V56 H1440 V80Z"/></svg>
+    <div class="wrap">
+      <h2><small><span data-pt="Personagens" data-en="Characters">Personagens</span></small><span data-pt="Quem trabalha na oficina" data-en="Who works at the print shop">Quem trabalha na oficina</span></h2>
+      <div class="palco">
+        <div class="palco-arte" aria-hidden="true"><svg viewBox="0 0 10 10" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ></svg></div>
+        <ul class="pers"><li class="revela" style="--c:#a3211c">
+          <div class="p-rosto"><svg viewBox="0 0 360 440" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/p-lyrebird.webp" width="360" height="440" preserveAspectRatio="none"/></svg></div>
+          <h3>Lyrebird</h3><p class="p-papel" data-pt="Guia · ave⁠-⁠lira" data-en="Guide · lyrebird">Guia · ave⁠-⁠lira</p><p class="p-desc" data-pt="Tem a cauda em forma de lira e as pontas das penas manchadas de tinta. Repete frases inteiras, inclusive as erradas. Pergunta: eu repeti ou entendi?" data-en="Her tail is shaped like a lyre and her feather tips are stained with ink. She repeats whole sentences, mistakes included. She asks: did I repeat it or understand it?">Tem a cauda em forma de lira e as pontas das penas manchadas de tinta. Repete frases inteiras, inclusive as erradas. Pergunta: eu repeti ou entendi?</p>
+        </li><li class="revela" style="--c:#a3211c">
+          <div class="p-rosto"><svg viewBox="0 0 360 440" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/p-caixa.webp" width="360" height="440" preserveAspectRatio="none"/></svg></div>
+          <h3>Dona Caixa-Alta</h3><p class="p-papel" data-pt="Tipógrafa · coruja" data-en="Typesetter · owl">Tipógrafa · coruja</p><p class="p-desc" data-pt="Guarda cada letra no lugar certo e não deixa ninguém jogar fora o texto original." data-en="She keeps every letter in its place and lets nobody throw away the original text.">Guarda cada letra no lugar certo e não deixa ninguém jogar fora o texto original.</p>
+        </li><li class="revela" style="--c:#a3211c">
+          <div class="p-rosto"><svg viewBox="0 0 360 440" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/p-bento.webp" width="360" height="440" preserveAspectRatio="none"/></svg></div>
+          <h3>Bento</h3><p class="p-papel" data-pt="Balconista · tatu" data-en="Clerk · armadillo">Balconista · tatu</p><p class="p-desc" data-pt="Lê as cartas de verdade, uma por uma. Sabe quando “ótimo” é ironia." data-en="He really reads the letters, one by one. He can tell when “great” is ironic.">Lê as cartas de verdade, uma por uma. Sabe quando “ótimo” é ironia.</p>
+        </li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="projeto" class="faixa f1">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V56 H1440 V80Z"/></svg>
+    <div class="wrap final">
+      <div class="revela">
+        <h2><small><span data-pt="Projeto final" data-en="Final project">Projeto final</span></small><span data-pt="A edição da cidade" data-en="The city edition">A edição da cidade</span></h2>
+        <p data-pt="Você escolhe uma coleção de textos sem dados pessoais e uma decisão a apoiar. Entrega a preparação justificada, um método simples, um segundo método, a medida por grupo, vinte erros lidos e uma página para quem decide. No meio do projeto chegam textos de outra origem, com outro jeito de escrever." data-en="You choose a collection of texts with no personal data and a decision to support. You deliver a justified preparation, a simple method, a second method, results by group, twenty mistakes you read and one page for whoever decides. Midway through, texts arrive from another source, with another way of writing.">Você escolhe uma coleção de textos sem dados pessoais e uma decisão a apoiar. Entrega a preparação justificada, um método simples, um segundo método, a medida por grupo, vinte erros lidos e uma página para quem decide. No meio do projeto chegam textos de outra origem, com outro jeito de escrever.</p>
+        <ul class="rubrica"><li class="revela" style="--peso:30"><b data-pt="Preparação" data-en="Preparation">Preparação</b><span class="r-barra" aria-hidden="true"><i></i></span><span class="r-peso">30%</span><span class="r-ev" data-pt="Limpeza e representação justificadas." data-en="Justified cleaning and representation.">Limpeza e representação justificadas.</span></li><li class="revela" style="--peso:30"><b data-pt="Modelo" data-en="Model">Modelo</b><span class="r-barra" aria-hidden="true"><i></i></span><span class="r-peso">30%</span><span class="r-ev" data-pt="Comparação e medida adequada." data-en="Comparison and a suitable measure.">Comparação e medida adequada.</span></li><li class="revela" style="--peso:25"><b data-pt="Erros" data-en="Mistakes">Erros</b><span class="r-barra" aria-hidden="true"><i></i></span><span class="r-peso">25%</span><span class="r-ev" data-pt="Lidos, com viés e privacidade." data-en="Read, with bias and privacy in mind.">Lidos, com viés e privacidade.</span></li><li class="revela" style="--peso:15"><b data-pt="Decisão" data-en="Decision">Decisão</b><span class="r-barra" aria-hidden="true"><i></i></span><span class="r-peso">15%</span><span class="r-ev" data-pt="Clara para quem não é da área." data-en="Clear to people outside the field.">Clara para quem não é da área.</span></li></ul>
+        <p class="nota" data-pt="Proposta de certificado: missões essenciais dos 12 mundos e projeto com pelo menos 75% na rubrica. É um certificado de conclusão de curso livre." data-en="Proposed certificate: the essential missions of all 12 worlds and a project with at least 75% on the rubric. It is a free-course completion certificate.">Proposta de certificado: missões essenciais dos 12 mundos e projeto com pelo menos 75% na rubrica. É um certificado de conclusão de curso livre.</p>
+      </div>
+      <div class="revela mvp">
+        <h2><small><span data-pt="Primeira versão" data-en="First version">Primeira versão</span></small><span data-pt="Por onde o jogo começa" data-en="Where the game starts">Por onde o jogo começa</span></h2>
+        <p data-pt="O primeiro recorte traz os mundos 1 a 6, da caixa de tipos à análise de sentimento." data-en="The first slice brings worlds 1 to 6, from the type case to sentiment analysis.">O primeiro recorte traz os mundos 1 a 6, da caixa de tipos à análise de sentimento.</p>
+        <ul class="chips"><li><span data-pt="Caixa de tipos" data-en="Type Case">Caixa de tipos</span></li><li><span data-pt="Composição" data-en="Composing">Composição</span></li><li><span data-pt="Prova" data-en="Proof">Prova</span></li><li><span data-pt="Peso" data-en="Weight">Peso</span></li><li><span data-pt="Triagem" data-en="Sorting">Triagem</span></li><li><span data-pt="Humor" data-en="Mood">Humor</span></li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="principios" class="faixa f0">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V56 H1440 V80Z"/></svg>
+    <div class="wrap">
+      <h2><small><span data-pt="Princípios" data-en="Principles">Princípios</span></small><span data-pt="Repetir não é entender" data-en="Repeating is not understanding">Repetir não é entender</span></h2>
+      <ul class="princ"><li class="revela"><span class="pr-n" aria-hidden="true">01</span><b data-pt="O original fica na mesa" data-en="The original stays on the bench">O original fica na mesa</b><span data-pt="Você vê o texto original, o preparado e o que virou número. Um clique volta à frase de partida." data-en="You see the original text, the prepared one and what became numbers. One click takes you back to the first sentence.">Você vê o texto original, o preparado e o que virou número. Um clique volta à frase de partida.</span></li><li class="revela"><span class="pr-n" aria-hidden="true">02</span><b data-pt="A gaveta dos erros" data-en="The drawer of mistakes">A gaveta dos erros</b><span data-pt="Todo classificador mostra o que errou. A missão só termina depois que você lê alguns." data-en="Every classifier shows what it got wrong. The mission only ends after you read some of them.">Todo classificador mostra o que errou. A missão só termina depois que você lê alguns.</span></li><li class="revela"><span class="pr-n" aria-hidden="true">03</span><b data-pt="Português em primeiro lugar" data-en="Real language first">Português em primeiro lugar</b><span data-pt="Acento, gíria, emoji e jeito de falar de cada região entram desde o começo." data-en="Accents, slang, emoji and regional ways of speaking are there from the start.">Acento, gíria, emoji e jeito de falar de cada região entram desde o começo.</span></li><li class="revela"><span class="pr-n" aria-hidden="true">04</span><b data-pt="Caderno no Google Colab" data-en="Google Colab notebook">Caderno no Google Colab</b><span data-pt="Os mundos de temas, vetores e BERT terminam em cadernos com gensim, spaCy e o BERTimbau de verdade. É um complemento: missões e certificado não dependem dele." data-en="The worlds on topics, vectors and BERT end with notebooks that use the real gensim, spaCy and BERTimbau. It is an extra: missions and the certificate don’t depend on it.">Os mundos de temas, vetores e BERT terminam em cadernos com gensim, spaCy e o BERTimbau de verdade. É um complemento: missões e certificado não dependem dele.</span></li></ul>
+      <div class="enquanto">
+        <div><h3 data-pt="Quer começar hoje?" data-en="Want to start today?">Quer começar hoje?</h3><p data-pt="O Coral.py já está no ar e é gratuito: aprenda Python do zero, com os textos, listas e dicionários usados aqui." data-en="Coral.py is already live and free: learn Python from scratch, with the strings, lists and dictionaries used here.">O Coral.py já está no ar e é gratuito: aprenda Python do zero, com os textos, listas e dicionários usados aqui.</p></div>
+        <a class="btn primario" href="/coral-py/"><span data-pt="Jogar o Coral.py" data-en="Play Coral.py">Jogar o Coral.py</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V56 H1440 V80Z"/></svg>
+  <div class="wrap rodape-in">
+    <div class="rodape-guia" aria-hidden="true"><svg viewBox="0 0 500 552" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><image href="img/arte/guia.webp" width="500" height="552" preserveAspectRatio="none"/></svg></div>
+    <div>
+    <p><a class="marca" href="#inicio"><img src="img/favicon.svg" alt="" width="28" height="28"><span>Lyrebird<b>.nlp</b></span></a></p>
+    <p data-pt="Lyrebird.nlp é uma proposta para a próxima leva da Code Fauna, uma coleção gratuita e open source de jogos para aprender tecnologia. O jogo ainda está em desenho, sem data de lançamento: esta ementa pode mudar." data-en="Lyrebird.nlp is a proposal for the next batch of Code Fauna, a free and open source collection of games to learn technology. The game is still being designed, with no release date: this syllabus may change.">Lyrebird.nlp é uma proposta para a próxima leva da Code Fauna, uma coleção gratuita e open source de jogos para aprender tecnologia. O jogo ainda está em desenho, sem data de lançamento: esta ementa pode mudar.</p>
+    <p class="links"><a href="/code-fauna/"><span data-pt="Todos os jogos da Code Fauna" data-en="All Code Fauna games">Todos os jogos da Code Fauna</span></a><a href="/code-fauna/privacidade/"><span data-pt="Privacidade" data-en="Privacy">Privacidade</span></a><a href="/code-fauna/termos/"><span data-pt="Termos de uso" data-en="Terms of use">Termos de uso</span></a></p>
+    <p class="licenca" data-pt="Código sob AGPL-3.0, conteúdo e arte sob CC BY-NC-SA 4.0." data-en="Code under AGPL-3.0, content and art under CC BY-NC-SA 4.0.">Código sob AGPL-3.0, conteúdo e arte sob CC BY-NC-SA 4.0.</p><p class="licenca" data-pt="A ave-lira vive no sudeste da Austrália e imita outras aves e os sons ao redor." data-en="The superb lyrebird lives in southeastern Australia and imitates other birds and the sounds around it.">A ave-lira vive no sudeste da Austrália e imita outras aves e os sons ao redor.</p>
+    </div>
+  </div>
+</footer>
+<script src="js/site.js?v=1"></script>
+</body>
+</html>

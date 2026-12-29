@@ -1,0 +1,16 @@
+{
+  "name": "Lyrebird.nlp · Code Fauna",
+  "short_name": "Lyrebird.nlp",
+  "start_url": "/lyrebird-nlp/",
+  "scope": "/lyrebird-nlp/",
+  "display": "standalone",
+  "background_color": "#f2ead9",
+  "theme_color": "#f2ead9",
+  "icons": [
+    {
+      "src": "img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

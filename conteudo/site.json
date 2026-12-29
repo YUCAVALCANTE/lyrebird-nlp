@@ -1,0 +1,797 @@
+{
+ "slug": "lyrebird-nlp",
+ "nome": "Lyrebird.nlp",
+ "base": "Lyrebird",
+ "sufixo": ".nlp",
+ "slogan": "Hear it. Count it. Mean it.",
+ "slogan_par": {
+  "pt": "Escute. Conte. Entenda.",
+  "en": "Hear it. Count it. Mean it."
+ },
+ "versao_css": 1,
+ "widget": {
+  "tipo": "terminal",
+  "titulo": {
+   "pt": "",
+   "en": ""
+  },
+  "linhas": []
+ },
+ "situacao": {
+  "pt": "Próxima leva da Code Fauna, ainda sem número",
+  "en": "Next batch of Code Fauna, no number yet"
+ },
+ "esquema": "light",
+ "cores": {
+  "fundo": "#f2ead9"
+ },
+ "nivel": "Intermediário",
+ "fontes": {
+  "google": "family=Alfa+Slab+One&family=Zilla+Slab:wght@400;500;700&family=JetBrains+Mono:wght@400;600;700"
+ },
+ "capa_txt": "Um jogo para aprender NLP e text mining: TF-IDF, sentimento, Word2Vec e BERT.",
+ "seo": {
+  "titulo": {
+   "pt": "Curso de NLP e text mining grátis em jogo: TF-IDF, sentimento, Word2Vec e BERT · Lyrebird.nlp",
+   "en": "Free NLP and text mining course as a game: TF-IDF, sentiment, Word2Vec and BERT · Lyrebird.nlp"
+  },
+  "desc": {
+   "pt": "Ementa de um jogo grátis para aprender processamento de linguagem natural (NLP) e text mining em Python: tokenização, TF-IDF, Naive Bayes, análise de sentimento, NER, LDA, Word2Vec e BERT. Em desenho, em português e inglês.",
+   "en": "Syllabus of a free game to learn natural language processing (NLP) and text mining in Python: tokenization, TF-IDF, Naive Bayes, sentiment analysis, NER, LDA, Word2Vec and BERT. In design, in Portuguese and English."
+  },
+  "ensina": [
+   "processamento de linguagem natural (NLP)",
+   "text mining",
+   "tokenização e BPE",
+   "stemming e lematização",
+   "bag of words",
+   "TF-IDF",
+   "similaridade de cosseno",
+   "Naive Bayes",
+   "análise de sentimento",
+   "reconhecimento de entidades (NER)",
+   "LDA e NMF",
+   "Word2Vec",
+   "GloVe",
+   "FastText",
+   "BERT e BERTimbau",
+   "NLTK",
+   "spaCy",
+   "Hugging Face Transformers"
+  ]
+ },
+ "hero": {
+  "botao": {
+   "pt": "Ver a ementa",
+   "en": "See the syllabus"
+  },
+  "kicker": {
+   "pt": "NLP e text mining",
+   "en": "NLP and text mining"
+  },
+  "lead": {
+   "pt": "A ave-lira Lyrebird imita qualquer frase com perfeição e não entende nenhuma. Na Tipografia Eco, você ensina o computador a ler cartas: do TF-IDF à análise de sentimento, ao Word2Vec e ao BERT.",
+   "en": "Lyrebird can imitate any sentence perfectly and understands none. At the Echo Print Shop, you teach the computer to read letters: from TF-IDF to sentiment analysis, Word2Vec and BERT."
+  }
+ },
+ "sobre": {
+  "texto": {
+   "pt": "Lyrebird.nlp é um jogo para aprender processamento de linguagem natural (NLP) e text mining em Python: tokenização, TF-IDF, Naive Bayes, análise de sentimento, LDA, Word2Vec e BERT. NLP é a área que transforma textos em algo que o computador consegue contar, comparar e classificar.",
+   "en": "Lyrebird.nlp is a game to learn natural language processing (NLP) and text mining in Python: tokenization, TF-IDF, Naive Bayes, sentiment analysis, LDA, Word2Vec and BERT. NLP is the field that turns text into something a computer can count, compare and classify."
+  },
+  "publico": {
+   "pt": "Pessoas de dados, atendimento, pesquisa, jornalismo e direito com textos demais para ler, e estudantes de computação, letras e ciências sociais. Pede Python básico, com textos, listas e dicionários.",
+   "en": "People in data, customer service, research, journalism and law with too much text to read, and students of computing, languages and social sciences. It asks for basic Python, with strings, lists and dictionaries."
+  },
+  "lugar": {
+   "pt": "Trilha sugerida: Inteligência artificial. Combina com Raccoon.ml, que ensina a classificar e medir, e com Axolotl.dl, que explica os transformers por dentro.",
+   "en": "Suggested track: Artificial intelligence. It pairs with Raccoon.ml, which teaches how to classify and measure, and with Axolotl.dl, which explains transformers from the inside."
+  }
+ },
+ "jornada": {
+  "titulo": {
+   "pt": "A oficina, em quatro móveis de gavetas",
+   "en": "The print shop, in four type cabinets"
+  },
+  "texto": {
+   "pt": "Cada gaveta guarda uma técnica. O que você decide limpar nas primeiras ainda muda o resultado das últimas.",
+   "en": "Each drawer holds one technique. What you choose to clean in the first ones still changes the result in the last."
+  },
+  "toque": {
+   "pt": "Toque numa gaveta",
+   "en": "Tap a drawer"
+  }
+ },
+ "ciclo": [
+  {
+   "nome": {
+    "pt": "Ler",
+    "en": "Read"
+   },
+   "desc": {
+    "pt": "Dez textos de verdade, antes de programar.",
+    "en": "Ten real texts, before coding."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Prever",
+    "en": "Predict"
+   },
+   "desc": {
+    "pt": "O que o método simples vai errar.",
+    "en": "What the simple method will get wrong."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Preparar",
+    "en": "Prepare"
+   },
+   "desc": {
+    "pt": "Limpar, representar ou classificar.",
+    "en": "Clean, represent or classify."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Medir",
+    "en": "Measure"
+   },
+   "desc": {
+    "pt": "E abrir a gaveta dos erros.",
+    "en": "And open the drawer of mistakes."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Mudar",
+    "en": "Change"
+   },
+   "desc": {
+    "pt": "Uma coisa por vez, e anotar o que se perdeu.",
+    "en": "One thing at a time, and note what was lost."
+   }
+  }
+ ],
+ "missao_demo": {
+  "titulo": {
+   "pt": "A carta que virou elogio",
+   "en": "The letter that became a compliment"
+  },
+  "cena": {
+   "pt": "Uma cliente escreveu: “Não gostei do atendimento.” O painel marcou como elogio. O código segue uma receita comum: letras minúsculas, sem pontuação e sem stopwords, que são as palavras muito frequentes.",
+   "en": "A customer wrote: “I did not like the service.” The dashboard filed it as a compliment. The code follows a common recipe: lowercase, no punctuation and no stopwords, which are the very frequent words."
+  },
+  "acao": {
+   "pt": "Você prevê o que sobra da frase em cada etapa, abre a mesa, acha a palavra perdida e muda a preparação.",
+   "en": "You predict what is left of the sentence at each step, open the bench, find the lost word and change the preparation."
+  },
+  "criterio": {
+   "pt": "As frases com negação melhoram sem piorar as outras, e você explica por que uma receita pronta de limpeza é uma decisão.",
+   "en": "Sentences with negation improve without hurting the others, and you explain why a ready-made cleaning recipe is a decision."
+  },
+  "transferencia": {
+   "pt": "Outro classificador acerta quase tudo, até textos sem opinião nenhuma. Mexer nas stopwords não ajuda: cada carta traz o nome do setor no rodapé, e o modelo aprendeu a ler o rodapé. A resposta vazou para dentro da pergunta.",
+   "en": "Another classifier gets almost everything right, even texts with no opinion at all. Changing the stopwords won’t help: every letter has the department’s name in its footer, and the model learned to read the footer. The answer leaked into the question."
+  }
+ },
+ "personagens_titulo": {
+  "pt": "Quem trabalha na oficina",
+  "en": "Who works at the print shop"
+ },
+ "personagens": [
+  {
+   "nome": "Lyrebird",
+   "arte": "p-lyrebird",
+   "cor": "#a3211c",
+   "papel": {
+    "pt": "Guia · ave-lira",
+    "en": "Guide · lyrebird"
+   },
+   "desc": {
+    "pt": "Tem a cauda em forma de lira e as pontas das penas manchadas de tinta. Repete frases inteiras, inclusive as erradas. Pergunta: eu repeti ou entendi?",
+    "en": "Her tail is shaped like a lyre and her feather tips are stained with ink. She repeats whole sentences, mistakes included. She asks: did I repeat it or understand it?"
+   }
+  },
+  {
+   "nome": "Dona Caixa-Alta",
+   "arte": "p-caixa",
+   "cor": "#a3211c",
+   "papel": {
+    "pt": "Tipógrafa · coruja",
+    "en": "Typesetter · owl"
+   },
+   "desc": {
+    "pt": "Guarda cada letra no lugar certo e não deixa ninguém jogar fora o texto original.",
+    "en": "She keeps every letter in its place and lets nobody throw away the original text."
+   }
+  },
+  {
+   "nome": "Bento",
+   "arte": "p-bento",
+   "cor": "#a3211c",
+   "papel": {
+    "pt": "Balconista · tatu",
+    "en": "Clerk · armadillo"
+   },
+   "desc": {
+    "pt": "Lê as cartas de verdade, uma por uma. Sabe quando “ótimo” é ironia.",
+    "en": "He really reads the letters, one by one. He can tell when “great” is ironic."
+   }
+  }
+ ],
+ "projeto": {
+  "titulo": {
+   "pt": "A edição da cidade",
+   "en": "The city edition"
+  },
+  "texto": {
+   "pt": "Você escolhe uma coleção de textos sem dados pessoais e uma decisão a apoiar. Entrega a preparação justificada, um método simples, um segundo método, a medida por grupo, vinte erros lidos e uma página para quem decide. No meio do projeto chegam textos de outra origem, com outro jeito de escrever.",
+   "en": "You choose a collection of texts with no personal data and a decision to support. You deliver a justified preparation, a simple method, a second method, results by group, twenty mistakes you read and one page for whoever decides. Midway through, texts arrive from another source, with another way of writing."
+  }
+ },
+ "rubrica": [
+  {
+   "nome": {
+    "pt": "Preparação",
+    "en": "Preparation"
+   },
+   "ev": {
+    "pt": "Limpeza e representação justificadas.",
+    "en": "Justified cleaning and representation."
+   },
+   "peso": 30
+  },
+  {
+   "nome": {
+    "pt": "Modelo",
+    "en": "Model"
+   },
+   "ev": {
+    "pt": "Comparação e medida adequada.",
+    "en": "Comparison and a suitable measure."
+   },
+   "peso": 30
+  },
+  {
+   "nome": {
+    "pt": "Erros",
+    "en": "Mistakes"
+   },
+   "ev": {
+    "pt": "Lidos, com viés e privacidade.",
+    "en": "Read, with bias and privacy in mind."
+   },
+   "peso": 25
+  },
+  {
+   "nome": {
+    "pt": "Decisão",
+    "en": "Decision"
+   },
+   "ev": {
+    "pt": "Clara para quem não é da área.",
+    "en": "Clear to people outside the field."
+   },
+   "peso": 15
+  }
+ ],
+ "rubrica_nota": {
+  "pt": "Proposta de certificado: missões essenciais dos 12 mundos e projeto com pelo menos 75% na rubrica. É um certificado de conclusão de curso livre.",
+  "en": "Proposed certificate: the essential missions of all 12 worlds and a project with at least 75% on the rubric. It is a free-course completion certificate."
+ },
+ "principios_titulo": {
+  "pt": "Repetir não é entender",
+  "en": "Repeating is not understanding"
+ },
+ "principios": [
+  {
+   "t": {
+    "pt": "O original fica na mesa",
+    "en": "The original stays on the bench"
+   },
+   "d": {
+    "pt": "Você vê o texto original, o preparado e o que virou número. Um clique volta à frase de partida.",
+    "en": "You see the original text, the prepared one and what became numbers. One click takes you back to the first sentence."
+   }
+  },
+  {
+   "t": {
+    "pt": "A gaveta dos erros",
+    "en": "The drawer of mistakes"
+   },
+   "d": {
+    "pt": "Todo classificador mostra o que errou. A missão só termina depois que você lê alguns.",
+    "en": "Every classifier shows what it got wrong. The mission only ends after you read some of them."
+   }
+  },
+  {
+   "t": {
+    "pt": "Português em primeiro lugar",
+    "en": "Real language first"
+   },
+   "d": {
+    "pt": "Acento, gíria, emoji e jeito de falar de cada região entram desde o começo.",
+    "en": "Accents, slang, emoji and regional ways of speaking are there from the start."
+   }
+  },
+  {
+   "t": {
+    "pt": "Caderno no Google Colab",
+    "en": "Google Colab notebook"
+   },
+   "d": {
+    "pt": "Os mundos de temas, vetores e BERT terminam em cadernos com gensim, spaCy e o BERTimbau de verdade. É um complemento: missões e certificado não dependem dele.",
+    "en": "The worlds on topics, vectors and BERT end with notebooks that use the real gensim, spaCy and BERTimbau. It is an extra: missions and the certificate don’t depend on it."
+   }
+  }
+ ],
+ "enquanto": {
+  "slug": "coral-py",
+  "nome": "Coral.py",
+  "texto": {
+   "pt": "O Coral.py já está no ar e é gratuito: aprenda Python do zero, com os textos, listas e dicionários usados aqui.",
+   "en": "Coral.py is already live and free: learn Python from scratch, with the strings, lists and dictionaries used here."
+  }
+ },
+ "aviso_rodape": {
+  "pt": "A ave-lira vive no sudeste da Austrália e imita outras aves e os sons ao redor.",
+  "en": "The superb lyrebird lives in southeastern Australia and imitates other birds and the sounds around it."
+ },
+ "atos": [
+  {
+   "nome": {
+    "pt": "Letra",
+    "en": "Letter"
+   }
+  },
+  {
+   "nome": {
+    "pt": "Linha",
+    "en": "Line"
+   }
+  },
+  {
+   "nome": {
+    "pt": "Página",
+    "en": "Page"
+   }
+  },
+  {
+   "nome": {
+    "pt": "Edição",
+    "en": "Edition"
+   }
+  }
+ ],
+ "mundos": [
+  {
+   "n": 1,
+   "nome": "Type Case",
+   "nome_pt": "Caixa de tipos",
+   "ato": 1,
+   "comp": {
+    "pt": "Texto como dado, codificação, acentos, emoji, maiúsculas e expressões regulares (regex)",
+    "en": "Text as data, encoding, accents, emoji, uppercase and regular expressions (regex)"
+   },
+   "missao": {
+    "pt": "Recuperar cartas com letras quebradas.",
+    "en": "Rescue letters with broken characters."
+   },
+   "sabe": {
+    "pt": "Preservar o original e testar a regra em casos estranhos.",
+    "en": "Preserve the original and test the rule on odd cases."
+   }
+  },
+  {
+   "n": 2,
+   "nome": "Composing",
+   "nome_pt": "Composição",
+   "ato": 1,
+   "comp": {
+    "pt": "Tokenização por palavra e por pedaço (BPE), frases, stopwords, stemming e lematização",
+    "en": "Word and subword tokenization (BPE), sentences, stopwords, stemming and lemmatization"
+   },
+   "missao": {
+    "pt": "Descobrir que limpeza estragou o sentido.",
+    "en": "Find out which cleaning step ruined the meaning."
+   },
+   "sabe": {
+    "pt": "Explicar com exemplo o que cada etapa apaga.",
+    "en": "Explain with an example what each step erases."
+   }
+  },
+  {
+   "n": 3,
+   "nome": "Proof",
+   "nome_pt": "Prova",
+   "ato": 1,
+   "comp": {
+    "pt": "Contagem, frequência, n-gramas, bag of words, nuvem de palavras e seus limites",
+    "en": "Counts, frequency, n-grams, bag of words, word clouds and their limits"
+   },
+   "missao": {
+    "pt": "Achar as reclamações que se repetem.",
+    "en": "Find the complaints that keep coming back."
+   },
+   "sabe": {
+    "pt": "Comparar contagens levando em conta o tamanho do texto.",
+    "en": "Compare counts taking text length into account."
+   }
+  },
+  {
+   "n": 4,
+   "nome": "Weight",
+   "nome_pt": "Peso",
+   "ato": 2,
+   "comp": {
+    "pt": "TF-IDF, similaridade de cosseno, busca por palavras e palavras-chave",
+    "en": "TF-IDF, cosine similarity, word search and keywords"
+   },
+   "missao": {
+    "pt": "Encontrar cartas parecidas com a de hoje.",
+    "en": "Find letters similar to today’s."
+   },
+   "sabe": {
+    "pt": "Fazer um cálculo pequeno à mão e conferir no código.",
+    "en": "Do a small calculation by hand and check it in code."
+   }
+  },
+  {
+   "n": 5,
+   "nome": "Sorting",
+   "nome_pt": "Triagem",
+   "ato": 2,
+   "comp": {
+    "pt": "Naive Bayes, regressão logística, SVM linear, treino e teste, precisão, revocação e F1",
+    "en": "Naive Bayes, logistic regression, linear SVM, train and test, precision, recall and F1"
+   },
+   "missao": {
+    "pt": "Mandar cada carta para o setor certo.",
+    "en": "Send each letter to the right department."
+   },
+   "sabe": {
+    "pt": "Partir do método simples e priorizar o erro mais caro.",
+    "en": "Start from the simple method and prioritize the costliest mistake."
+   }
+  },
+  {
+   "n": 6,
+   "nome": "Mood",
+   "nome_pt": "Humor",
+   "ato": 2,
+   "comp": {
+    "pt": "Análise de sentimento com dicionário e com modelo, negação, ironia, nota e texto que discordam",
+    "en": "Sentiment analysis with a lexicon and with a model, negation, irony, ratings that disagree with the text"
+   },
+   "missao": {
+    "pt": "Medir a satisfação sem cair no “não gostei”.",
+    "en": "Measure satisfaction without tripping on “did not like”."
+   },
+   "sabe": {
+    "pt": "Tratar a negação e declarar a ironia como limite.",
+    "en": "Handle negation and state irony as a limit."
+   }
+  },
+  {
+   "n": 7,
+   "nome": "Names",
+   "nome_pt": "Nomes",
+   "ato": 3,
+   "comp": {
+    "pt": "Reconhecimento de entidades (NER), regras, padrões, relações simples e anonimização",
+    "en": "Named entity recognition (NER), rules, patterns, simple relations and anonymization"
+   },
+   "missao": {
+    "pt": "Tirar dados pessoais antes de publicar as cartas.",
+    "en": "Remove personal data before publishing the letters."
+   },
+   "sabe": {
+    "pt": "Procurar de propósito as falhas da anonimização.",
+    "en": "Look for anonymization failures on purpose."
+   }
+  },
+  {
+   "n": 8,
+   "nome": "Drawers",
+   "nome_pt": "Gavetas",
+   "ato": 3,
+   "comp": {
+    "pt": "Temas com LDA e NMF, agrupamento, número de temas e nome dado por pessoas",
+    "en": "Topics with LDA and NMF, clustering, number of topics and names given by people"
+   },
+   "missao": {
+    "pt": "Organizar cinco anos de cartas.",
+    "en": "Organize five years of letters."
+   },
+   "sabe": {
+    "pt": "Conferir o tema em textos lidos, não só em palavras.",
+    "en": "Check a topic in texts you read, not only in its words."
+   }
+  },
+  {
+   "n": 9,
+   "nome": "Neighbors",
+   "nome_pt": "Vizinhos",
+   "ato": 3,
+   "comp": {
+    "pt": "Word2Vec, GloVe, FastText, vetores de frase, contexto, analogias e viés",
+    "en": "Word2Vec, GloVe, FastText, sentence vectors, context, analogies and bias"
+   },
+   "missao": {
+    "pt": "Descobrir por que “banco” tem dois vizinhos tão diferentes.",
+    "en": "Find out why “bank” has two such different neighbors."
+   },
+   "sabe": {
+    "pt": "Explicar o limite de um só vetor por palavra.",
+    "en": "Explain the limit of a single vector per word."
+   }
+  },
+  {
+   "n": 10,
+   "nome": "Masks",
+   "nome_pt": "Máscaras",
+   "ato": 4,
+   "comp": {
+    "pt": "BERT e BERTimbau, atenção em conceito, palavra mascarada, uso pronto, ajuste fino e custo",
+    "en": "BERT and BERTimbau, attention as a concept, masked words, ready-made use, fine-tuning and cost"
+   },
+   "missao": {
+    "pt": "Decidir se o modelo grande vale a troca.",
+    "en": "Decide whether the big model is worth the switch."
+   },
+   "sabe": {
+    "pt": "Comparar o ganho com o TF-IDF, com tempo e memória.",
+    "en": "Compare the gain with TF-IDF, including time and memory."
+   }
+  },
+  {
+   "n": 11,
+   "nome": "Margins",
+   "nome_pt": "Margens",
+   "ato": 4,
+   "comp": {
+    "pt": "Rótulos, concordância, desbalanceamento, vazamento, variação regional, viés, privacidade e textos gerados por IA",
+    "en": "Labels, agreement, imbalance, leakage, regional variation, bias, privacy and AI-generated text"
+   },
+   "missao": {
+    "pt": "Descobrir por que o classificador trata mal um bairro.",
+    "en": "Find out why the classifier treats one neighborhood badly."
+   },
+   "sabe": {
+    "pt": "Abrir o resultado por grupo e propor uma correção.",
+    "en": "Break the result down by group and propose a fix."
+   }
+  },
+  {
+   "n": 12,
+   "nome": "Front Page",
+   "nome_pt": "Primeira página",
+   "ato": 4,
+   "comp": {
+    "pt": "Projeto final: de textos brutos a uma decisão",
+    "en": "Final project: from raw text to a decision"
+   },
+   "missao": {
+    "pt": "Publicar a edição que responde à cidade.",
+    "en": "Publish the edition that answers the city."
+   },
+   "sabe": {
+    "pt": "Entregar um processo que outra pessoa consegue repetir, com erros lidos e limites claros.",
+    "en": "Deliver a process someone else can repeat, with mistakes read and limits stated."
+   }
+  }
+ ],
+ "pergunta": {
+  "tipo": "rodadas",
+  "rodadas": [
+   {
+    "arte": "leitura-1",
+    "arte_fim": "leitura-1b",
+    "situacao": {
+     "pt": "A frase: “Não gostei do atendimento.” O código passa tudo para minúsculas, tira a pontuação e remove as stopwords.",
+     "en": "The sentence: “I did not like the service.” The code makes it lowercase, strips punctuation and removes the stopwords."
+    },
+    "situacao_fim": {
+     "pt": "A palavra “não” estava na lista de stopwords. Ela foi embora junto com “do”.",
+     "en": "The word “not” was on the stopword list. It left along with “I”, “did” and “the”."
+    },
+    "pergunta": {
+     "pt": "O que sobra da frase no fim?",
+     "en": "What is left of the sentence at the end?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "não gostei atendimento",
+       "en": "not like service"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Seria o ideal. Mas confira a lista de stopwords: “não” está nela.",
+       "en": "That would be ideal. But check the stopword list: “not” is on it."
+      }
+     },
+     {
+      "texto": {
+       "pt": "gostei atendimento",
+       "en": "like service"
+      },
+      "certa": true,
+      "porque": {
+       "pt": "Isso. Sobrou um elogio.",
+       "en": "That’s it. What’s left is a compliment."
+      }
+     },
+     {
+      "texto": {
+       "pt": "não gostei",
+       "en": "not like"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "“Atendimento” não é uma palavra tão frequente. Ela fica.",
+       "en": "“Service” is not such a frequent word. It stays."
+      }
+     }
+    ]
+   },
+   {
+    "arte": "leitura-2",
+    "arte_fim": "leitura-2b",
+    "situacao": {
+     "pt": "O painel recebeu “gostei atendimento” e marcou como elogio. Alguém sugere comprar um modelo melhor.",
+     "en": "The dashboard received “like service” and filed it as a compliment. Someone suggests buying a better model."
+    },
+    "situacao_fim": {
+     "pt": "Nenhum modelo consegue usar uma palavra que foi apagada antes dele. O conserto fica na preparação.",
+     "en": "No model can use a word that was erased before it. The fix belongs in the preparation."
+    },
+    "pergunta": {
+     "pt": "Onde está o conserto?",
+     "en": "Where is the fix?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Trocar por um modelo maior",
+       "en": "Switch to a bigger model"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Ele receberia as mesmas duas palavras. Como saberia do “não”?",
+       "en": "It would receive the same two words. How would it know about the “not”?"
+      }
+     },
+     {
+      "texto": {
+       "pt": "Juntar mais cartas para treinar",
+       "en": "Collect more letters for training"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Todas passariam pela mesma limpeza e perderiam o “não”.",
+       "en": "They would all go through the same cleaning and lose the “not”."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Tirar “não” da lista de stopwords",
+       "en": "Take “not” off the stopword list"
+      },
+      "certa": true,
+      "porque": {
+       "pt": "Isso. A limpeza é uma decisão, e esta apagava o sentido.",
+       "en": "That’s it. Cleaning is a decision, and this one erased the meaning."
+      }
+     }
+    ]
+   },
+   {
+    "arte": "leitura-3",
+    "arte_fim": "leitura-3b",
+    "situacao": {
+     "pt": "Agora “não” fica. Mas o modelo conta palavra por palavra: “não” em um lado, “gostei” no outro.",
+     "en": "Now “not” stays. But the model counts word by word: “not” on one side, “like” on the other."
+    },
+    "situacao_fim": {
+     "pt": "O par “não gostei” virou uma peça só. Falta medir de novo nas frases com negação e ler os erros que ficaram.",
+     "en": "The pair “not like” became a single piece. What’s left is to measure again on sentences with negation and read the remaining mistakes."
+    },
+    "pergunta": {
+     "pt": "Como fazer “não gostei” contar como uma coisa só?",
+     "en": "How can “not like” count as one thing?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Contar também pares de palavras",
+       "en": "Count pairs of words too"
+      },
+      "certa": true,
+      "porque": {
+       "pt": "Isso. São os bigramas, um tipo de n-grama.",
+       "en": "That’s it. These are bigrams, a kind of n-gram."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Apagar “gostei” quando houver “não”",
+       "en": "Erase “like” whenever there is a “not”"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Você perderia outra palavra. E “não vi defeito, gostei” ficaria sem o elogio.",
+       "en": "You would lose another word. And “not a single flaw, I like it” would lose its praise."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Contar cada “não” duas vezes",
+       "en": "Count each “not” twice"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Ele pesaria mais, mas continuaria separado do que está negando.",
+       "en": "It would weigh more, but would still be apart from what it negates."
+      }
+     }
+    ]
+   }
+  ],
+  "nome_rodada": {
+   "pt": "Etapa",
+   "en": "Step"
+  },
+  "errado": {
+   "pt": "Ainda não. Leia o motivo e tente outra.",
+   "en": "Not yet. Read why and try another."
+  },
+  "amigo": "p-caixa",
+  "aviso": {
+   "pt": "Bancada da Dona Caixa-Alta",
+   "en": "Dona Caixa-Alta’s bench"
+  },
+  "convite": {
+   "pt": "Uma reclamação foi parar na pilha dos elogios. Descubra em que etapa o sentido se perdeu.",
+   "en": "A complaint ended up in the compliments pile. Find the step where the meaning got lost."
+  },
+  "comeco": {
+   "pt": "Eu repeti ou entendi?",
+   "en": "Did I repeat it or understand it?"
+  },
+  "certo": {
+   "pt": "Boa! Olhe a bancada.",
+   "en": "Nice! Look at the bench."
+  },
+  "acabou": {
+   "pt": "Pronto: agora a carta diz o que a cliente disse.",
+   "en": "Done: now the letter says what the customer said."
+  },
+  "fim": {
+   "titulo": {
+    "pt": "Reclamação recuperada",
+    "en": "Complaint recovered"
+   },
+   "texto": {
+    "pt": "Você achou a palavra apagada, consertou a limpeza e juntou o par. No jogo, você também mede de novo e lê os erros que sobraram.",
+    "en": "You found the erased word, fixed the cleaning and joined the pair. In the game, you also measure again and read the mistakes that remain."
+   }
+  }
+ },
+ "mvp": {
+  "texto": {
+   "pt": "O primeiro recorte traz os mundos 1 a 6, da caixa de tipos à análise de sentimento.",
+   "en": "The first slice brings worlds 1 to 6, from the type case to sentiment analysis."
+  },
+  "mundos": [
+   "Type Case",
+   "Composing",
+   "Proof",
+   "Weight",
+   "Sorting",
+   "Mood"
+  ]
+ }
+}
