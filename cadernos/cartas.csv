@@ -1,0 +1,326 @@
+id,setor,humor,ironia,bairro,ano,texto
+0,ônibus,reclama,0,Centro,2022,O ônibus das sete passou lotado e não parou no ponto.
+1,ônibus,reclama,0,Alto,2022,Esperei quarenta minutos pela linha 12 e cheguei atrasada no trabalho.
+2,ônibus,reclama,0,Estação,2022,"A linha 7 atrasa todo santo dia, e ninguém explica o motivo."
+3,ônibus,elogia,0,Centro,2022,O motorista da linha 3 esperou minha avó sentar antes de arrancar. Muito obrigada!
+4,ônibus,elogia,0,Alto,2023,O ônibus novo tem ar fresco e assento confortável.
+5,ônibus,neutra,0,Estação,2023,A linha 7 vai funcionar no feriado? Preciso saber o horário.
+6,ônibus,reclama,0,Centro,2023,O cobrador não tinha troco e me fez descer no ponto seguinte.
+7,ônibus,reclama,0,Alto,2023,Tiraram o ponto da praça sem avisar quem usa.
+8,ônibus,reclama,1,Centro,2023,Parabéns pela pontualidade: só uma hora de atraso hoje.
+9,ônibus,elogia,0,Estação,2023,Não tenho do que reclamar: a linha 9 chega sempre na hora.
+10,ônibus,reclama,0,Alto,2023,A rampa do ônibus está quebrada e a cadeira de rodas não sobe.
+11,ônibus,neutra,0,Centro,2024,Gostaria de pedir um ponto coberto na rua do mercado.
+12,ônibus,reclama,0,Estação,2024,O último ônibus saiu dez minutos antes do horário e fiquei na rua.
+13,ônibus,elogia,0,Centro,2024,"O aplicativo de horário ficou bom, agora sei quando o ônibus chega."
+14,ônibus,reclama,0,Estação,2024,"O aplicativo de horário diz que o ônibus vem, e ele não vem."
+15,ônibus,reclama,1,Alto,2024,"Que maravilha, mais um ônibus que finge que não viu o ponto."
+16,ônibus,reclama,0,Centro,2024,O motorista corre demais na descida e freia em cima da faixa.
+17,ônibus,elogia,0,Alto,2024,Esqueci a mochila no ônibus e devolveram no mesmo dia. Nunca vi cuidado igual.
+18,ônibus,neutra,0,Alto,2024,Qual linha passa perto da biblioteca aos domingos?
+19,ônibus,reclama,0,Centro,2025,A passagem subiu e o ônibus continua velho e sujo.
+20,ônibus,reclama,0,Estação,2025,Os bancos da linha 7 estão rasgados e molhados de chuva.
+21,ônibus,elogia,0,Estação,2025,Mudaram o horário da linha 7 e agora dá tempo de chegar na escola.
+22,ônibus,reclama,0,Alto,2025,Não recomendo depender da linha 12: hoje faltaram dois carros.
+23,ônibus,neutra,0,Centro,2025,A linha 3 muda de trajeto durante a obra da ponte?
+24,ônibus,reclama,0,Centro,2025,"O ponto da praça ficou sem banco, e os idosos esperam em pé."
+25,ônibus,reclama,1,Estação,2025,Adoro pagar passagem para viajar na porta. Nota dez.
+26,ônibus,elogia,0,Centro,2025,"Motorista educada, viagem tranquila e ônibus limpo. Gostei muito."
+27,ônibus,reclama,0,Alto,2025,A campainha não funciona e a gente precisa gritar para descer.
+28,ônibus,reclama,0,Estação,2026,O ônibus quebrou na ladeira e ninguém mandou outro.
+29,ônibus,elogia,0,Alto,2026,Colocaram mais carros na linha 12 e a espera caiu pela metade.
+30,ônibus,neutra,0,Centro,2026,Perdi um guarda-chuva azul na linha 3. Onde procuro?
+31,ônibus,reclama,0,Centro,2026,O motorista fechou a porta na minha cara e foi embora.
+32,ônibus,reclama,0,Alto,2026,Nunca passa ônibus depois das dez da noite no Alto.
+33,ônibus,elogia,0,Estação,2026,O ônibus não atrasou nenhuma vez este mês. Excelente!
+34,ônibus,neutra,0,Estação,2026,Como faço o cartão de estudante para a passagem?
+35,ônibus,reclama,0,Estação,2026,O cartão de passagem descontou duas vezes na mesma viagem.
+36,ônibus,reclama,1,Centro,2026,"Ótimo, o ônibus chegou. Pena que era o de ontem."
+37,ônibus,reclama,0,Centro,2026,"Viajei em pé até o fim da linha, com criança no colo, e ninguém ajudou."
+38,ônibus,elogia,0,Centro,2026,O novo ponto coberto ficou ótimo nos dias de chuva.
+39,ônibus,reclama,0,Alto,2026,A linha 12 mudou de trajeto e não colocaram aviso no ponto.
+40,ônibus,reclama,0,Barra Velha,2022,"O busu num passou de novo, fiquei plantada no ponto."
+41,ônibus,reclama,0,Barra Velha,2023,"Busu cheio demais, vcs tem q botar mais carro."
+42,ônibus,reclama,0,Barra Velha,2024,O motô passou direto e nem olhou pra gente.
+43,ônibus,elogia,0,Barra Velha,2024,"Motô gente fina, esperou a coroa subir no busu."
+44,ônibus,reclama,0,Barra Velha,2025,"Dois busu quebrado na mesma semana, tá osso."
+45,ônibus,reclama,0,Barra Velha,2025,Pq o busu da Barra é sempre o mais velho?
+46,ônibus,elogia,0,Barra Velha,2026,"O busu novo ficou massa, num quebra mais."
+47,ônibus,reclama,0,Barra Velha,2026,"Depois das nove num tem busu, a gente volta na canela."
+48,ônibus,neutra,0,Barra Velha,2026,O busu da Barra roda no feriado tb?
+49,ônibus,reclama,0,Barra Velha,2026,Motô freou de vez e a galera caiu tudo.
+50,posto,reclama,0,Centro,2022,Cheguei ao posto às seis e a médica não veio.
+51,posto,reclama,0,Alto,2022,Três meses para marcar uma consulta com o dentista.
+52,posto,elogia,0,Centro,2022,A enfermeira explicou o curativo com paciência. Muito obrigado!
+53,posto,reclama,0,Estação,2022,Não tem remédio de pressão na farmácia do posto há duas semanas.
+54,posto,neutra,0,Centro,2022,O posto vacina contra gripe no sábado?
+55,posto,elogia,0,Alto,2023,A sala de vacina ficou limpa e a fila anda rápido.
+56,posto,reclama,0,Estação,2023,O telefone do posto toca e ninguém atende.
+57,posto,reclama,0,Centro,2023,Meu filho com febre esperou quatro horas por atendimento.
+58,posto,reclama,1,Alto,2023,Ótimo atendimento: a recepção me mandou voltar mês que vem.
+59,posto,elogia,0,Estação,2023,O doutor ouviu tudo com calma e acertou o remédio.
+60,posto,reclama,0,Centro,2023,Perderam meu exame de sangue e precisei colher outra vez.
+61,posto,neutra,0,Alto,2023,Preciso de encaminhamento para fazer fisioterapia?
+62,posto,reclama,0,Alto,2024,O posto do Alto está sem médico desde março.
+63,posto,elogia,0,Centro,2024,Não esperei nem dez minutos e fui muito bem atendida.
+64,posto,reclama,0,Estação,2024,A cadeira da sala de espera quebrou e ninguém conserta.
+65,posto,reclama,0,Centro,2024,Não gostei do atendimento no posto.
+66,posto,reclama,1,Estação,2024,Que eficiência! Marcaram minha consulta para depois do parto.
+67,posto,elogia,0,Alto,2024,"A dentista do posto é ótima, perdi o medo."
+68,posto,neutra,0,Estação,2024,Qual o horário da coleta de exame de sangue?
+69,posto,reclama,0,Alto,2024,Fiquei duas horas com dor no peito esperando na recepção.
+70,posto,reclama,0,Centro,2025,A receita venceu porque o posto não tinha vaga.
+71,posto,elogia,0,Alto,2025,A equipe do posto visitou minha mãe em casa. Gostei demais.
+72,posto,reclama,0,Estação,2025,A médica nem levantou a cabeça para me examinar.
+73,posto,reclama,0,Alto,2025,"Faltou gaze e luva, e o curativo ficou para outro dia."
+74,posto,neutra,0,Centro,2025,A vacina da dengue já chegou ao posto?
+75,posto,elogia,0,Estação,2025,A farmácia do posto voltou a ter insulina. Que alívio.
+76,posto,reclama,1,Centro,2025,Adorei: cinco horas de espera para ouvir que era virose.
+77,posto,reclama,0,Centro,2025,Minha filha alérgica tomou o remédio errado no posto.
+78,posto,reclama,0,Estação,2026,O resultado do exame não aparece no sistema.
+79,posto,elogia,0,Centro,2026,A médica nova é atenciosa e não tem pressa.
+80,posto,neutra,0,Alto,2026,Posso levar a receita de outra cidade na farmácia do posto?
+81,posto,reclama,0,Alto,2026,A ambulância demorou uma hora para chegar.
+82,posto,reclama,0,Centro,2026,Chamaram meu nome errado e perdi a vez na fila.
+83,posto,elogia,0,Estação,2026,"O mutirão de exame funcionou, resolvi tudo em um dia."
+84,posto,reclama,0,Estação,2026,Ninguém sabe dizer quando a insulina volta.
+85,posto,elogia,0,Alto,2026,Nunca fui tão bem tratada em um posto de saúde.
+86,posto,reclama,0,Barra Velha,2023,Num tem dotô no postinho faz um mês.
+87,posto,reclama,0,Barra Velha,2024,Fui no postinho com o menino quente e mandaram voltar pra casa.
+88,posto,elogia,0,Barra Velha,2024,"As meninas do postinho são um amor, me trataram mt bem."
+89,posto,reclama,0,Barra Velha,2025,Cheguei cedinho no postinho e a ficha já tinha acabado.
+90,posto,reclama,0,Barra Velha,2025,Cadê a injeção de açúcar do postinho? Minha vó tá sem.
+91,posto,neutra,0,Barra Velha,2026,O postinho abre sábado pra tomar vacina?
+92,posto,elogia,0,Barra Velha,2026,"Dotô novo do postinho é massa, explica tudinho."
+93,posto,reclama,0,Barra Velha,2026,Minha vó passou mal e o postinho tava fechado.
+94,ruas,reclama,0,Centro,2022,O buraco da rua do mercado já furou dois pneus meus.
+95,ruas,reclama,0,Alto,2022,A lâmpada do poste queimou e a esquina ficou escura.
+96,ruas,elogia,0,Centro,2022,Consertaram a calçada da escola em uma semana. Ótimo trabalho.
+97,ruas,neutra,0,Estação,2022,Quando começa a obra da ponte da Estação?
+98,ruas,reclama,0,Estação,2023,Abriram um buraco para consertar o cano e não fecharam.
+99,ruas,reclama,0,Centro,2023,O semáforo da avenida fica verde para os dois lados.
+100,ruas,reclama,1,Estação,2023,Lindo o lago que abriram na minha rua. Só faltam os patos.
+101,ruas,elogia,0,Alto,2023,A praça nova ficou linda e bem iluminada.
+102,ruas,reclama,0,Alto,2023,Minha mãe caiu na calçada quebrada e machucou o joelho.
+103,ruas,neutra,0,Centro,2023,Posso plantar uma árvore na calçada da minha casa?
+104,ruas,reclama,0,Estação,2024,O asfalto novo já está cheio de rachadura.
+105,ruas,reclama,0,Centro,2024,Três postes apagados na avenida e nenhuma previsão de conserto.
+106,ruas,elogia,0,Estação,2024,Trocaram as lâmpadas e agora a rua ficou clara.
+107,ruas,reclama,1,Centro,2024,"Parabéns, o buraco fez aniversário de um ano."
+108,ruas,reclama,0,Alto,2024,A placa da esquina caiu e os carros entram na contramão.
+109,ruas,neutra,0,Alto,2024,A rua do Alto vai ser asfaltada este ano?
+110,ruas,reclama,0,Estação,2024,O barulho da obra começa às cinco da manhã.
+111,ruas,elogia,0,Centro,2024,Não faltou luz nenhuma noite desde a troca da fiação.
+112,ruas,reclama,0,Centro,2025,A faixa de pedestre sumiu depois da obra.
+113,ruas,reclama,0,Alto,2025,O galho da árvore caiu em cima do fio e solta faísca.
+114,ruas,elogia,0,Alto,2025,Taparam o buraco da ladeira no mesmo dia. Gostei da rapidez.
+115,ruas,reclama,0,Estação,2025,A obra da ponte parou e o desvio passa pela minha porta.
+116,ruas,neutra,0,Centro,2025,Quem cuida da poda das árvores da avenida?
+117,ruas,reclama,0,Centro,2025,Não dá para andar de noite: a rua inteira está sem luz.
+118,ruas,reclama,1,Alto,2025,Excelente a pintura da faixa: durou uma chuva inteira.
+119,ruas,elogia,0,Estação,2025,A ponte ficou pronta antes do prazo. Nunca pensei que veria isso.
+120,ruas,reclama,0,Alto,2026,Colocaram o poste no meio da calçada e a cadeira de rodas não passa.
+121,ruas,reclama,0,Estação,2026,O bueiro está sem tampa na frente da escola.
+122,ruas,elogia,0,Centro,2026,O semáforo novo organizou a avenida.
+123,ruas,neutra,0,Estação,2026,A rua da feira fecha para carro no domingo?
+124,ruas,reclama,0,Centro,2026,A luz do poste pisca a noite toda na minha janela.
+125,ruas,reclama,0,Alto,2026,"Ninguém conserta a calçada, e já caíram três pessoas."
+126,ruas,elogia,0,Alto,2026,"A rampa da calçada não tem degrau, e meu pai passa sozinho."
+127,ruas,reclama,0,Estação,2026,O asfalto afundou depois da chuva e a rua virou um degrau.
+128,ruas,reclama,0,Barra Velha,2022,"A rua tá no breu faz dias, ninguém troca a luz."
+129,ruas,reclama,0,Barra Velha,2023,"Cratera na frente de casa, carro nenhum passa."
+130,ruas,elogia,0,Barra Velha,2024,"Ajeitaram a ladeira da Barra, ficou top."
+131,ruas,reclama,0,Barra Velha,2024,Caí na cratera de noite pq num tem luz nenhuma.
+132,ruas,reclama,0,Barra Velha,2025,"Passa obra em todo canto, menos na Barra."
+133,ruas,reclama,0,Barra Velha,2025,"Choveu, a ladeira virou lama e ninguém sobe."
+134,ruas,neutra,0,Barra Velha,2026,Vão ajeitar a ladeira esse ano ou num vão?
+135,ruas,elogia,0,Barra Velha,2026,"Agora tem luz até no beco, obrigada viu!"
+136,ruas,reclama,0,Barra Velha,2026,"Fio caído no beco faz três dias, tá um perigo."
+137,feira,reclama,0,Centro,2022,Comprei tomate na feira e metade estava estragada.
+138,feira,reclama,0,Alto,2022,"A balança da barraca de peixe está errada, pesei em casa."
+139,feira,elogia,0,Centro,2022,A feira de domingo tem a melhor fruta da cidade.
+140,feira,neutra,0,Estação,2022,A feira vai abrir na véspera de Natal?
+141,feira,reclama,0,Estação,2022,O feirante gritou comigo porque pedi a nota.
+142,feira,elogia,0,Alto,2023,O pastel da feira continua ótimo e com preço justo.
+143,feira,reclama,0,Centro,2023,O preço da banana muda conforme a cara do freguês.
+144,feira,reclama,1,Centro,2023,"Que delícia, comprei queijo e ganhei um bolor de brinde."
+145,feira,reclama,0,Alto,2023,Não gostei da feira: peixe sem gelo no sol do meio-dia.
+146,feira,elogia,0,Estação,2023,O rapaz da barraca de verdura separou tudo para mim. Muito gentil.
+147,feira,neutra,0,Centro,2023,Como consigo uma vaga para vender bolo na feira?
+148,feira,reclama,0,Estação,2023,A fila do caixa da feira é longa e não anda.
+149,feira,reclama,0,Centro,2024,Recebi o troco errado e o feirante não quis conferir.
+150,feira,elogia,0,Centro,2024,A barraca de queijo deixa provar antes. Gostei muito.
+151,feira,reclama,0,Alto,2024,O corredor da feira está tão apertado que o carrinho não passa.
+152,feira,neutra,0,Alto,2024,Tem barraca de produto orgânico na feira do Alto?
+153,feira,reclama,1,Estação,2024,Adorei o tomate: duro como pedra e caro como joia.
+154,feira,reclama,0,Estação,2024,A carne da barraca estava com cheiro ruim.
+155,feira,elogia,0,Alto,2024,Não troco a feira por mercado nenhum: tudo fresco.
+156,feira,reclama,0,Centro,2024,Cobraram a sacola sem avisar e ainda reclamaram da nota.
+157,feira,elogia,0,Estação,2025,A feira mudou para a praça coberta e melhorou muito.
+158,feira,reclama,0,Alto,2025,O peixe parecia fresco e não estava: passei mal a noite toda.
+159,feira,neutra,0,Estação,2025,Qual o dia da feira na Estação?
+160,feira,reclama,0,Centro,2025,A barraca da banana ocupa a porta da minha casa.
+161,feira,elogia,0,Centro,2025,O feirante devolveu o dinheiro sem discutir. Excelente.
+162,feira,reclama,0,Estação,2025,Achei pedra no feijão e cobraram o preço do melhor.
+163,feira,reclama,1,Alto,2025,Parabéns pela promoção: leve dois ovos quebrados e pague três.
+164,feira,elogia,0,Alto,2025,A feira está mais organizada e o preço ficou visível.
+165,feira,reclama,0,Alto,2026,O preço dobrou no feriado e a fruta era da semana passada.
+166,feira,neutra,0,Centro,2026,A feira aceita cartão ou só dinheiro?
+167,feira,reclama,0,Centro,2026,"Não compro mais na barraca de peixe, a balança nunca bate."
+168,feira,elogia,0,Estação,2026,Nunca comi morango tão doce. A feira está de parabéns.
+169,feira,reclama,0,Estação,2026,O som da barraca de disco está alto demais.
+170,feira,elogia,0,Centro,2026,"Achei tudo na feira, gastei pouco e fui bem atendido."
+171,feira,reclama,0,Alto,2026,Venderam ovo podre e ninguém assume a culpa.
+172,feira,reclama,0,Barra Velha,2023,A macaxeira da feirinha tava toda preta por dentro.
+173,feira,elogia,0,Barra Velha,2024,"Feirinha da Barra é a melhor, tudo fresquinho."
+174,feira,reclama,0,Barra Velha,2024,"O moço do peixe roubou no peso, conferi em casa."
+175,feira,reclama,0,Barra Velha,2025,Jerimum caro desse jeito num dá pra levar.
+176,feira,elogia,0,Barra Velha,2025,"Achei macaxeira boa e barata, voltei feliz."
+177,feira,neutra,0,Barra Velha,2026,Vai ter feirinha no São João?
+178,feira,reclama,0,Barra Velha,2026,A moça num tinha troco e fiquei no prejuízo.
+179,feira,reclama,0,Barra Velha,2026,"Camarão passado na feirinha, a casa toda passou mal."
+180,limpeza,reclama,0,Centro,2022,O caminhão do lixo não passa há uma semana.
+181,limpeza,reclama,0,Estação,2022,A lixeira da praça está cheia e o lixo cai no chão.
+182,limpeza,elogia,0,Alto,2022,A varrição da rua voltou e a calçada ficou limpa.
+183,limpeza,neutra,0,Centro,2022,Qual o dia da coleta seletiva no Centro?
+184,limpeza,reclama,0,Alto,2023,Jogam entulho no terreno e aparece rato em casa.
+185,limpeza,reclama,1,Estação,2023,Que perfume maravilhoso o do lixo acumulado na esquina.
+186,limpeza,elogia,0,Centro,2023,Os garis trabalham com alegria e deixam tudo limpo.
+187,limpeza,reclama,0,Centro,2023,O caminhão do lixo passa às cinco e acorda o bairro.
+188,limpeza,reclama,0,Estação,2023,O cheiro do esgoto aberto entra pela janela.
+189,limpeza,neutra,0,Alto,2024,Onde entrego pilha e remédio vencido?
+190,limpeza,reclama,0,Alto,2024,Recolheram o lixo e deixaram metade espalhada na calçada.
+191,limpeza,elogia,0,Centro,2024,A coleta seletiva não atrasou nenhuma semana.
+192,limpeza,reclama,0,Centro,2024,O terreno baldio está com mato alto e água parada.
+193,limpeza,reclama,1,Alto,2024,Ótima ideia tirar a lixeira: agora o lixo mora no chão.
+194,limpeza,elogia,0,Estação,2024,Limparam o rio e a praça no mutirão. Ficou lindo.
+195,limpeza,reclama,0,Estação,2025,Não tem lixeira na praça da Estação.
+196,limpeza,reclama,0,Alto,2025,O lixo do mercado fica na rua até segunda-feira.
+197,limpeza,neutra,0,Estação,2025,Vocês recolhem sofá velho? Como peço?
+198,limpeza,elogia,0,Estação,2025,Colocaram lixeira nova e o cheiro ruim acabou.
+199,limpeza,reclama,0,Centro,2025,Queimam lixo no terreno e a fumaça entra em casa.
+200,limpeza,reclama,0,Centro,2026,O caminhão misturou o reciclável com o lixo comum.
+201,limpeza,elogia,0,Alto,2026,Nunca vi a rua tão limpa depois da feira.
+202,limpeza,reclama,0,Estação,2026,Água parada no terreno e mosquito no bairro inteiro.
+203,limpeza,neutra,0,Centro,2026,A coleta de lixo muda de horário no feriado?
+204,limpeza,reclama,0,Alto,2026,Varreram a rua e empurraram a sujeira para o bueiro.
+205,limpeza,reclama,0,Barra Velha,2023,O carro do lixo num sobe a ladeira da Barra.
+206,limpeza,reclama,0,Barra Velha,2024,Mosquito demais por causa do valão aberto.
+207,limpeza,elogia,0,Barra Velha,2025,"O mutirão limpou o valão, ficou outra coisa."
+208,limpeza,reclama,0,Barra Velha,2026,"Valão entupido, o fedor tá demais."
+209,limpeza,reclama,0,Barra Velha,2026,Faz dez dias q num recolhem nada na Barra.
+210,ônibus,reclama,0,Centro,2023,Pedi para descer no ponto do hospital e o motorista seguiu direto.
+211,ônibus,reclama,0,Estação,2022,O ônibus chega tão cheio que não dá nem para entrar.
+212,ônibus,elogia,0,Alto,2022,A viagem até o Centro ficou mais rápida com a faixa exclusiva.
+213,ônibus,reclama,0,Alto,2024,O motorista discutiu com uma passageira e todos desceram com medo.
+214,ônibus,neutra,0,Estação,2025,A linha 9 aceita bicicleta nos fins de semana?
+215,ônibus,elogia,0,Centro,2023,Viajo todo dia na linha 3 e quase sempre vou sentado.
+216,ônibus,reclama,0,Alto,2025,Só um carro na linha 12 para o bairro inteiro.
+217,ônibus,reclama,0,Estação,2024,A porta do ônibus prendeu a mochila do meu filho.
+218,posto,reclama,0,Centro,2022,Saí do posto sem atendimento depois de três horas na fila.
+219,posto,reclama,0,Alto,2023,Remarcaram minha consulta pela terceira vez.
+220,posto,elogia,0,Estação,2024,O médico descobriu meu problema no primeiro exame.
+221,posto,reclama,0,Estação,2023,O posto mandou meu pai embora com falta de ar.
+222,posto,elogia,0,Centro,2023,A recepção ficou mais organizada com a senha.
+223,posto,neutra,0,Centro,2024,Preciso estar em jejum para a coleta de sangue?
+224,posto,reclama,0,Alto,2022,A farmácia do posto fecha antes do fim das consultas.
+225,posto,reclama,0,Alto,2025,Marcaram o exame e a máquina está quebrada desde janeiro.
+226,ruas,reclama,0,Centro,2026,A tampa do bueiro cedeu e um carro ficou preso.
+227,ruas,reclama,0,Estação,2022,Falta placa na rua nova e os entregadores se perdem.
+228,ruas,elogia,0,Estação,2023,Pintaram a ciclovia e ficou seguro pedalar até o trabalho.
+229,ruas,reclama,0,Alto,2022,O poste está torto e pode cair em cima da casa.
+230,ruas,elogia,0,Centro,2025,Asfaltaram a rua do mercado e o barulho diminuiu.
+231,ruas,neutra,0,Alto,2025,Como peço um quebra-mola na frente da creche?
+232,ruas,reclama,0,Centro,2024,O semáforo de pedestre não dá tempo de atravessar.
+233,ruas,reclama,0,Estação,2025,A calçada da Estação acaba no meio do caminho.
+234,feira,reclama,0,Centro,2025,Paguei por um quilo de uva e levei setecentos gramas.
+235,feira,elogia,0,Alto,2023,A senhora da barraca de flores faz o domingo mais bonito.
+236,feira,reclama,0,Estação,2024,As barracas abrem tarde e acabam os produtos bons.
+237,feira,elogia,0,Centro,2022,Comprei verdura fresca e barata na feira do Centro.
+238,feira,reclama,0,Alto,2022,Achei uma barata na caixa de morango.
+239,feira,neutra,0,Alto,2026,Posso levar meu cachorro na feira?
+240,feira,reclama,0,Centro,2026,"Ninguém coloca o preço, e a gente descobre na hora de pagar."
+241,feira,elogia,0,Estação,2022,O mel da barraca do fundo é excelente.
+242,limpeza,reclama,0,Alto,2022,O lixo ficou três dias na porta e os cachorros rasgaram o saco.
+243,limpeza,reclama,0,Centro,2025,A praça amanhece cheia de garrafa e copo de plástico.
+244,limpeza,elogia,0,Centro,2026,Recolheram o sofá velho um dia depois do pedido.
+245,limpeza,reclama,0,Estação,2024,O esgoto voltou pelo ralo e inundou a cozinha.
+246,limpeza,neutra,0,Estação,2023,Posso colocar vidro na coleta seletiva?
+247,limpeza,elogia,0,Alto,2024,A rua do Alto nunca esteve tão bem varrida.
+248,limpeza,reclama,0,Estação,2026,A lixeira quebrou e colocaram um balde no lugar.
+249,limpeza,reclama,0,Centro,2022,Deixaram um colchão molhado na calçada há um mês.
+250,ônibus,elogia,0,Centro,2022,"Gostei do ônibus novo, a viagem ficou confortável."
+251,ônibus,reclama,0,Centro,2022,"Não gostei do ônibus novo, a viagem ficou apertada."
+252,ônibus,elogia,0,Estação,2022,"Motorista gentil e ônibus na hora, obrigada."
+253,ônibus,elogia,0,Alto,2022,A cobradora ajudou minha mãe a subir. Muito gentil.
+254,ônibus,reclama,0,Alto,2023,O motorista não foi gentil e a viagem não foi tranquila.
+255,ônibus,elogia,0,Centro,2024,"A linha 3 melhorou muito, chega na hora e vai limpa."
+256,ônibus,reclama,0,Estação,2024,A linha 7 não melhorou nada com o horário novo.
+257,ônibus,elogia,0,Estação,2025,Excelente ideia o cartão de passagem para a família.
+258,ônibus,elogia,0,Alto,2025,Agora o ônibus passa de dez em dez minutos. Ótimo!
+259,ônibus,reclama,1,Alto,2026,"Ótimo motorista, excelente memória: lembrou de parar só no fim da linha."
+260,ônibus,elogia,0,Centro,2026,"Adorei a linha noturna, voltei do trabalho tranquila."
+261,ônibus,elogia,0,Barra Velha,2023,O motô novo é gentil e o busu vem limpinho.
+262,ônibus,elogia,0,Barra Velha,2025,"Gostei do busu com ar, ficou massa demais."
+263,ônibus,reclama,0,Barra Velha,2024,"Gostei não do busu novo, aperta tudo."
+264,posto,elogia,0,Centro,2022,"Gostei do atendimento no posto, todos atenciosos."
+265,posto,elogia,0,Alto,2022,A enfermeira foi gentil e a vacina nem doeu.
+266,posto,elogia,0,Estação,2022,Consulta marcada em uma semana. Fiquei feliz.
+267,posto,elogia,0,Centro,2024,Recepção rápida e médico atencioso. Obrigado!
+268,posto,reclama,0,Alto,2023,O médico não foi atencioso e não explicou nada.
+269,posto,reclama,0,Estação,2025,O atendimento não foi bom e a recepção não ajudou.
+270,posto,elogia,0,Centro,2025,"Excelente equipe, resolveram meu problema na hora."
+271,posto,elogia,0,Alto,2025,"Ótimo o posto abrir mais cedo, consegui ir antes do trabalho."
+272,posto,elogia,0,Estação,2026,"Adorei a doutora, explicou o exame linha por linha."
+273,posto,reclama,1,Estação,2026,Excelente memória a do posto: esqueceram de mim duas vezes.
+274,posto,elogia,0,Centro,2026,Perdi o medo de exame com a enfermeira do posto. Obrigada.
+275,posto,elogia,0,Barra Velha,2023,"Fui bem tratado no postinho, gente boa demais."
+276,posto,elogia,0,Barra Velha,2025,"Gostei do postinho pintado, ficou lindo."
+277,posto,reclama,0,Barra Velha,2026,"Gostei não da recepção, moça sem paciência."
+278,ruas,elogia,0,Centro,2022,A rua ficou ótima depois do asfalto novo. Obrigado!
+279,ruas,elogia,0,Alto,2022,"Gostei da iluminação da praça, ficou segura."
+280,ruas,elogia,0,Estação,2024,Excelente a equipe da obra: limparam tudo no fim do dia.
+281,ruas,reclama,0,Centro,2023,"A obra não ficou boa, a calçada continua torta."
+282,ruas,reclama,0,Estação,2022,Não gostei da praça nova: tiraram as árvores.
+283,ruas,elogia,0,Centro,2023,"A rampa nova ajudou muito, obrigada pela rapidez."
+284,ruas,elogia,0,Alto,2024,A rua ficou bonita com as árvores novas.
+285,ruas,elogia,0,Estação,2025,"Melhorou a luz da Estação, agora volto a pé tranquilo."
+286,ruas,reclama,1,Centro,2026,Maravilha de obra: a rua ficou ótima para barco.
+287,ruas,reclama,1,Estação,2026,"Adorei a calçada nova, dá para tropeçar com conforto."
+288,ruas,elogia,0,Centro,2026,"Muito boa a ponte nova, parabéns aos operários."
+289,ruas,elogia,0,Barra Velha,2023,"Trocaram a luz do beco, ficou massa."
+290,ruas,reclama,0,Barra Velha,2024,"Gostei não da obra, deixaram a cratera pior."
+291,feira,elogia,0,Centro,2023,Gostei da feira: fruta fresca e feirante gentil.
+292,feira,elogia,0,Estação,2023,"Excelente a barraca de temperos, voltei com a sacola cheia."
+293,feira,elogia,0,Alto,2022,A fruta estava doce e o preço ótimo.
+294,feira,reclama,0,Estação,2022,A fruta não estava boa e o preço não era justo.
+295,feira,reclama,0,Alto,2023,"O feirante não foi gentil, e a verdura não estava fresca."
+296,feira,elogia,0,Centro,2025,Ótimo domingo na feira com música e pastel.
+297,feira,elogia,0,Estação,2024,Adorei o bolo da barraca da Estação. Parabéns!
+298,feira,elogia,0,Alto,2026,"Feira limpa, organizada e com produto fresco. Gostei."
+299,feira,reclama,1,Centro,2025,"Excelente peixe, tão fresco que já estava falando."
+300,feira,reclama,1,Estação,2026,Ótimo atendimento na barraca: gritaram comigo com muita educação.
+301,feira,elogia,0,Barra Velha,2023,"O moço da macaxeira é gentil, escolhe a melhor pra mim."
+302,feira,elogia,0,Barra Velha,2026,"Jerimum docinho e barato, gostei demais."
+303,feira,reclama,0,Barra Velha,2024,"Gostei não da feirinha hoje, tudo murcho."
+304,limpeza,elogia,0,Centro,2022,"Obrigada aos garis, a praça ficou linda."
+305,limpeza,elogia,0,Estação,2022,"Gostei da coleta nova, passa no horário."
+306,limpeza,elogia,0,Alto,2023,O bairro está limpo e sem cheiro. Parabéns!
+307,limpeza,reclama,0,Alto,2025,A coleta nova não é boa: não passa no horário.
+308,limpeza,elogia,0,Centro,2025,"O rio melhorou muito, até voltou a ter peixe."
+309,limpeza,elogia,0,Estação,2026,"Excelente o mutirão contra o mosquito, equipe atenciosa."
+310,limpeza,reclama,1,Centro,2024,Adorei a nova decoração da praça: cinquenta sacos de lixo.
+311,limpeza,reclama,1,Estação,2025,Parabéns pela limpeza: a poeira foi toda para dentro de casa.
+312,limpeza,elogia,0,Alto,2025,"A lixeira com tampa ajudou, obrigado pela ideia."
+313,limpeza,elogia,0,Barra Velha,2024,"Limparam o beco todinho, ficou lindo demais."
+314,limpeza,reclama,0,Barra Velha,2025,"Gostei não do mutirão, deixaram o lixo no valão."
+315,ônibus,elogia,0,Estação,2023,O ponto novo da Estação tem luz e banco. Gostei.
+316,ônibus,elogia,0,Centro,2024,"Motorista atencioso, esperou a cadeira de rodas subir."
+317,posto,elogia,0,Alto,2024,"Sem fila e sem demora, saí do posto em meia hora."
+318,posto,elogia,0,Estação,2023,Não faltou remédio e não faltou carinho.
+319,ruas,elogia,0,Estação,2026,Sem buraco e sem poeira: a rua da Estação mudou.
+320,ruas,elogia,0,Alto,2023,A obra não atrasou e não fez sujeira.
+321,feira,elogia,0,Centro,2024,Comprei sem medo: a balança não erra mais.
+322,feira,elogia,0,Alto,2025,Nunca saí da feira sem um sorriso do feirante.
+323,limpeza,elogia,0,Estação,2024,"Não vejo mais lixo no rio, que alegria."
+324,limpeza,elogia,0,Centro,2023,"Sem cheiro, sem rato, sem mosquito: a limpeza funcionou."

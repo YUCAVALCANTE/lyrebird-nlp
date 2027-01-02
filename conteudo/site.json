@@ -80,8 +80,8 @@
    "en": "Lyrebird.nlp is a game to learn natural language processing (NLP) and text mining in Python: tokenization, TF-IDF, Naive Bayes, sentiment analysis, LDA, Word2Vec and BERT. NLP is the field that turns text into something a computer can count, compare and classify."
   },
   "publico": {
-   "pt": "Pessoas de dados, atendimento, pesquisa, jornalismo e direito com textos demais para ler, e estudantes de computação, letras e ciências sociais. Pede Python básico, com textos, listas e dicionários.",
-   "en": "People in data, customer service, research, journalism and law with too much text to read, and students of computing, languages and social sciences. It asks for basic Python, with strings, lists and dictionaries."
+   "pt": "Pessoas de dados, atendimento, pesquisa, jornalismo e direito com textos demais para ler, e estudantes de computação, letras e ciências sociais. Pede Python básico, com textos, listas, dicionários e funções. O que passa disso vem explicado em cada exercício.",
+   "en": "People in data, customer service, research, journalism and law with too much text to read, and students of computing, languages and social sciences. It asks for basic Python, with strings, lists, dictionaries and functions. Anything beyond that is explained in each exercise."
   },
   "lugar": {
    "pt": "Trilha sugerida: Inteligência artificial. Combina com Raccoon.ml, que ensina a classificar e medir, e com Axolotl.dl, que explica os transformers por dentro.",
