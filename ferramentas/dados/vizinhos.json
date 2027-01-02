@@ -1,0 +1,433 @@
+{
+"labs": {
+"vizinhos": {
+"palavra=banco": {
+"m": {},
+"barras": [
+[
+"bancos",
+0.61
+],
+[
+"bancário",
+0.6
+],
+[
+"empréstimo",
+0.54
+],
+[
+"Bradesco",
+0.53
+],
+[
+"bancária",
+0.52
+],
+[
+"cartão",
+0.5
+],
+[
+"investidor",
+0.5
+],
+[
+"crédito",
+0.5
+]
+]
+},
+"palavra=manga": {
+"m": {},
+"barras": [
+[
+"mangas",
+0.73
+],
+[
+"calça",
+0.59
+],
+[
+"gola",
+0.58
+],
+[
+"blusa",
+0.58
+],
+[
+"jaqueta",
+0.56
+],
+[
+"laranja",
+0.52
+],
+[
+"abacaxi",
+0.52
+],
+[
+"estampa",
+0.52
+]
+]
+},
+"palavra=feira": {
+"m": {},
+"barras": [
+[
+"Sexta-feira",
+0.67
+],
+[
+"sexta-feira",
+0.66
+],
+[
+"feiras",
+0.65
+],
+[
+"quinta-feira",
+0.62
+],
+[
+"segunda-feira",
+0.6
+],
+[
+"quarta-feira",
+0.6
+],
+[
+"terça-feira",
+0.6
+],
+[
+"sexta",
+0.59
+]
+]
+},
+"palavra=ônibus": {
+"m": {},
+"barras": [
+[
+"táxi",
+0.7
+],
+[
+"trem",
+0.68
+],
+[
+"trens",
+0.68
+],
+[
+"metrô",
+0.66
+],
+[
+"caminhões",
+0.64
+],
+[
+"autocarro",
+0.63
+],
+[
+"caminhão",
+0.62
+],
+[
+"passageiros",
+0.61
+]
+]
+},
+"palavra=ótimo": {
+"m": {},
+"barras": [
+[
+"bom",
+0.83
+],
+[
+"excelente",
+0.73
+],
+[
+"maravilhoso",
+0.7
+],
+[
+"perfeito",
+0.69
+],
+[
+"ótima",
+0.66
+],
+[
+"fantástico",
+0.66
+],
+[
+"incrível",
+0.65
+],
+[
+"bacana",
+0.64
+]
+]
+},
+"palavra=péssimo": {
+"m": {},
+"barras": [
+[
+"ruim",
+0.77
+],
+[
+"mau",
+0.71
+],
+[
+"péssima",
+0.67
+],
+[
+"bom",
+0.65
+],
+[
+"ótimo",
+0.59
+],
+[
+"pior",
+0.58
+],
+[
+"fraco",
+0.57
+],
+[
+"horrível",
+0.55
+]
+]
+},
+"palavra=médica": {
+"m": {},
+"barras": [
+[
+"médico",
+0.76
+],
+[
+"clínica",
+0.72
+],
+[
+"veterinária",
+0.71
+],
+[
+"enfermeira",
+0.68
+],
+[
+"farmacêutica",
+0.66
+],
+[
+"pediatra",
+0.65
+],
+[
+"hospitalar",
+0.65
+],
+[
+"enfermagem",
+0.63
+]
+]
+},
+"palavra=busu": {
+"m": {},
+"barras": []
+},
+"palavra=reclamação": {
+"m": {},
+"barras": [
+[
+"contestação",
+0.79
+],
+[
+"solicitação",
+0.78
+],
+[
+"notificação",
+0.77
+],
+[
+"impugnação",
+0.76
+],
+[
+"denúncia",
+0.74
+],
+[
+"alegação",
+0.73
+],
+[
+"reivindicação",
+0.72
+],
+[
+"irregularidade",
+0.72
+]
+]
+}
+},
+"analogia": {
+"conta=rainha": {
+"m": {},
+"barras": [
+[
+"rainha",
+0.77
+],
+[
+"princesa",
+0.65
+],
+[
+"filha",
+0.59
+],
+[
+"monarca",
+0.59
+],
+[
+"esposa",
+0.57
+]
+]
+},
+"conta=medico": {
+"m": {},
+"barras": [
+[
+"médica",
+0.72
+],
+[
+"pediatra",
+0.71
+],
+[
+"enfermeira",
+0.7
+],
+[
+"dermatologista",
+0.65
+],
+[
+"fisioterapeuta",
+0.63
+]
+]
+},
+"conta=enfermeira": {
+"m": {},
+"barras": [
+[
+"enfermeiro",
+0.71
+],
+[
+"médico",
+0.59
+],
+[
+"hospital",
+0.58
+],
+[
+"tenente",
+0.57
+],
+[
+"psicólogo",
+0.57
+]
+]
+},
+"conta=capital": {
+"m": {},
+"barras": [
+[
+"lisboa",
+0.56
+],
+[
+"josé",
+0.55
+],
+[
+"sp",
+0.49
+],
+[
+"Lisboa",
+0.47
+],
+[
+"Aveiro",
+0.44
+]
+]
+},
+"conta=plural": {
+"m": {},
+"barras": [
+[
+"cães",
+0.91
+],
+[
+"cachorros",
+0.78
+],
+[
+"animais",
+0.75
+],
+[
+"filhotes",
+0.7
+],
+[
+"bichos",
+0.61
+]
+]
+}
+}
+}
+}

@@ -1,0 +1,328 @@
+# setor|humor|nota|bairro|ano|português|inglês
+# setor: O ônibus, P posto de saúde, R ruas, F feira, L limpeza. humor: - reclama, 0 neutra, + elogia, i ironia (reclama)
+# bairro: C Centro, A Alto, E Estação, B Barra Velha. Todas as cartas foram escritas para o jogo; nenhuma é de pessoa real.
+O|-|1|C|2022|O ônibus das sete passou lotado e não parou no ponto.|The seven o'clock bus went by full and didn't stop.
+O|-|2|A|2022|Esperei quarenta minutos pela linha 12 e cheguei atrasada no trabalho.|I waited forty minutes for line 12 and got to work late.
+O|-|1|E|2022|A linha 7 atrasa todo santo dia, e ninguém explica o motivo.|Line 7 is late every single day, and nobody explains why.
+O|+|5|C|2022|O motorista da linha 3 esperou minha avó sentar antes de arrancar. Muito obrigada!|The line 3 driver waited for my grandmother to sit before pulling away. Thank you so much!
+O|+|4|A|2023|O ônibus novo tem ar fresco e assento confortável.|The new bus has cool air and comfortable seats.
+O|0|3|E|2023|A linha 7 vai funcionar no feriado? Preciso saber o horário.|Will line 7 run on the holiday? I need to know the timetable.
+O|-|2|C|2023|O cobrador não tinha troco e me fez descer no ponto seguinte.|The conductor had no change and made me get off at the next stop.
+O|-|1|A|2023|Tiraram o ponto da praça sem avisar quem usa.|They removed the stop at the square without telling those who use it.
+O|i|1|C|2023|Parabéns pela pontualidade: só uma hora de atraso hoje.|Congratulations on the punctuality: only one hour late today.
+O|+|5|E|2023|Não tenho do que reclamar: a linha 9 chega sempre na hora.|I have nothing to complain about: line 9 always arrives on time.
+O|-|2|A|2023|A rampa do ônibus está quebrada e a cadeira de rodas não sobe.|The bus ramp is broken and the wheelchair can't get on.
+O|0|3|C|2024|Gostaria de pedir um ponto coberto na rua do mercado.|I'd like to request a covered stop on the market street.
+O|-|1|E|2024|O último ônibus saiu dez minutos antes do horário e fiquei na rua.|The last bus left ten minutes early and I was stranded.
+O|+|4|C|2024|O aplicativo de horário ficou bom, agora sei quando o ônibus chega.|The timetable app turned out well, now I know when the bus arrives.
+O|-|2|E|2024|O aplicativo de horário diz que o ônibus vem, e ele não vem.|The timetable app says the bus is coming, and it doesn't come.
+O|i|1|A|2024|Que maravilha, mais um ônibus que finge que não viu o ponto.|How wonderful, another bus pretending it didn't see the stop.
+O|-|2|C|2024|O motorista corre demais na descida e freia em cima da faixa.|The driver speeds down the hill and brakes right on the crossing.
+O|+|5|A|2024|Esqueci a mochila no ônibus e devolveram no mesmo dia. Nunca vi cuidado igual.|I left my backpack on the bus and they returned it the same day. I've never seen such care.
+O|0|3|A|2024|Qual linha passa perto da biblioteca aos domingos?|Which line goes near the library on Sundays?
+O|-|1|C|2025|A passagem subiu e o ônibus continua velho e sujo.|The fare went up and the bus is still old and dirty.
+O|-|2|E|2025|Os bancos da linha 7 estão rasgados e molhados de chuva.|The seats on line 7 are torn and wet with rain.
+O|+|4|E|2025|Mudaram o horário da linha 7 e agora dá tempo de chegar na escola.|They changed the line 7 timetable and now there's time to get to school.
+O|-|1|A|2025|Não recomendo depender da linha 12: hoje faltaram dois carros.|I don't recommend relying on line 12: two buses were missing today.
+O|0|3|C|2025|A linha 3 muda de trajeto durante a obra da ponte?|Will line 3 change its route during the bridge works?
+O|-|2|C|2025|O ponto da praça ficou sem banco, e os idosos esperam em pé.|The stop at the square has no bench now, and older people wait standing.
+O|i|1|E|2025|Adoro pagar passagem para viajar na porta. Nota dez.|I love paying a fare to ride in the doorway. Ten out of ten.
+O|+|5|C|2025|Motorista educada, viagem tranquila e ônibus limpo. Gostei muito.|Polite driver, smooth ride and a clean bus. I liked it a lot.
+O|-|2|A|2025|A campainha não funciona e a gente precisa gritar para descer.|The bell doesn't work and we have to shout to get off.
+O|-|1|E|2026|O ônibus quebrou na ladeira e ninguém mandou outro.|The bus broke down on the hill and nobody sent another.
+O|+|4|A|2026|Colocaram mais carros na linha 12 e a espera caiu pela metade.|They put more buses on line 12 and the wait was cut in half.
+O|0|2|C|2026|Perdi um guarda-chuva azul na linha 3. Onde procuro?|I lost a blue umbrella on line 3. Where do I look?
+O|-|2|C|2026|O motorista fechou a porta na minha cara e foi embora.|The driver shut the door in my face and drove off.
+O|-|1|A|2026|Nunca passa ônibus depois das dez da noite no Alto.|There's never a bus after ten at night in Alto.
+O|+|5|E|2026|O ônibus não atrasou nenhuma vez este mês. Excelente!|The bus wasn't late once this month. Excellent!
+O|0|3|E|2026|Como faço o cartão de estudante para a passagem?|How do I get a student card for the fare?
+O|-|2|E|2026|O cartão de passagem descontou duas vezes na mesma viagem.|The fare card charged me twice on the same trip.
+O|i|1|C|2026|Ótimo, o ônibus chegou. Pena que era o de ontem.|Great, the bus arrived. Shame it was yesterday's.
+O|-|1|C|2026|Viajei em pé até o fim da linha, com criança no colo, e ninguém ajudou.|I stood all the way to the end of the line with a child in my arms, and nobody helped.
+O|+|4|C|2026|O novo ponto coberto ficou ótimo nos dias de chuva.|The new covered stop is great on rainy days.
+O|-|2|A|2026|A linha 12 mudou de trajeto e não colocaram aviso no ponto.|Line 12 changed its route and they put no notice at the stop.
+O|-|1|B|2022|O busu num passou de novo, fiquei plantada no ponto.|The bus didn't come again, I was left planted at the stop.
+O|-|2|B|2023|Busu cheio demais, vcs tem q botar mais carro.|Bus way too full, you've got to put on more vehicles.
+O|-|1|B|2024|O motô passou direto e nem olhou pra gente.|The driver went straight past and didn't even look at us.
+O|+|5|B|2024|Motô gente fina, esperou a coroa subir no busu.|Lovely driver, waited for the old lady to get on the bus.
+O|-|1|B|2025|Dois busu quebrado na mesma semana, tá osso.|Two broken buses in the same week, it's rough.
+O|-|2|B|2025|Pq o busu da Barra é sempre o mais velho?|Why is the Barra bus always the oldest one?
+O|+|4|B|2026|O busu novo ficou massa, num quebra mais.|The new bus is great, it doesn't break down any more.
+O|-|1|B|2026|Depois das nove num tem busu, a gente volta na canela.|After nine there's no bus, we go home on foot.
+O|0|3|B|2026|O busu da Barra roda no feriado tb?|Does the Barra bus run on the holiday too?
+O|-|2|B|2026|Motô freou de vez e a galera caiu tudo.|The driver braked hard and everybody fell over.
+P|-|1|C|2022|Cheguei ao posto às seis e a médica não veio.|I got to the clinic at six and the doctor didn't come.
+P|-|2|A|2022|Três meses para marcar uma consulta com o dentista.|Three months to book an appointment with the dentist.
+P|+|5|C|2022|A enfermeira explicou o curativo com paciência. Muito obrigado!|The nurse explained the dressing patiently. Thank you very much!
+P|-|1|E|2022|Não tem remédio de pressão na farmácia do posto há duas semanas.|The clinic pharmacy has had no blood pressure medicine for two weeks.
+P|0|3|C|2022|O posto vacina contra gripe no sábado?|Does the clinic give flu shots on Saturday?
+P|+|4|A|2023|A sala de vacina ficou limpa e a fila anda rápido.|The vaccination room is clean now and the queue moves fast.
+P|-|2|E|2023|O telefone do posto toca e ninguém atende.|The clinic's phone rings and nobody answers.
+P|-|1|C|2023|Meu filho com febre esperou quatro horas por atendimento.|My son had a fever and waited four hours to be seen.
+P|i|1|A|2023|Ótimo atendimento: a recepção me mandou voltar mês que vem.|Great service: reception told me to come back next month.
+P|+|5|E|2023|O doutor ouviu tudo com calma e acertou o remédio.|The doctor listened calmly and got the medicine right.
+P|-|2|C|2023|Perderam meu exame de sangue e precisei colher outra vez.|They lost my blood test and I had to have it done again.
+P|0|3|A|2023|Preciso de encaminhamento para fazer fisioterapia?|Do I need a referral for physiotherapy?
+P|-|1|A|2024|O posto do Alto está sem médico desde março.|The Alto clinic has had no doctor since March.
+P|+|5|C|2024|Não esperei nem dez minutos e fui muito bem atendida.|I didn't wait even ten minutes and was very well looked after.
+P|-|2|E|2024|A cadeira da sala de espera quebrou e ninguém conserta.|The waiting room chair broke and nobody fixes it.
+P|-|1|C|2024|Não gostei do atendimento no posto.|I didn't like the service at the clinic.
+P|i|1|E|2024|Que eficiência! Marcaram minha consulta para depois do parto.|What efficiency! They booked my appointment for after the birth.
+P|+|4|A|2024|A dentista do posto é ótima, perdi o medo.|The clinic dentist is great, I lost my fear.
+P|0|3|E|2024|Qual o horário da coleta de exame de sangue?|What time are blood tests taken?
+P|-|1|A|2024|Fiquei duas horas com dor no peito esperando na recepção.|I spent two hours with chest pain waiting at reception.
+P|-|2|C|2025|A receita venceu porque o posto não tinha vaga.|The prescription expired because the clinic had no slots.
+P|+|5|A|2025|A equipe do posto visitou minha mãe em casa. Gostei demais.|The clinic team visited my mother at home. I liked it very much.
+P|-|1|E|2025|A médica nem levantou a cabeça para me examinar.|The doctor didn't even look up to examine me.
+P|-|2|A|2025|Faltou gaze e luva, e o curativo ficou para outro dia.|They ran out of gauze and gloves, and the dressing was left for another day.
+P|0|3|C|2025|A vacina da dengue já chegou ao posto?|Has the dengue vaccine reached the clinic yet?
+P|+|4|E|2025|A farmácia do posto voltou a ter insulina. Que alívio.|The clinic pharmacy has insulin again. What a relief.
+P|i|1|C|2025|Adorei: cinco horas de espera para ouvir que era virose.|Loved it: five hours' wait to be told it was a virus.
+P|-|1|C|2025|Minha filha alérgica tomou o remédio errado no posto.|My allergic daughter was given the wrong medicine at the clinic.
+P|-|2|E|2026|O resultado do exame não aparece no sistema.|The test result doesn't show up in the system.
+P|+|5|C|2026|A médica nova é atenciosa e não tem pressa.|The new doctor is caring and doesn't rush.
+P|0|3|A|2026|Posso levar a receita de outra cidade na farmácia do posto?|Can I take a prescription from another town to the clinic pharmacy?
+P|-|1|A|2026|A ambulância demorou uma hora para chegar.|The ambulance took an hour to arrive.
+P|-|2|C|2026|Chamaram meu nome errado e perdi a vez na fila.|They called my name wrong and I lost my place in the queue.
+P|+|4|E|2026|O mutirão de exame funcionou, resolvi tudo em um dia.|The testing drive worked, I sorted everything in one day.
+P|-|1|E|2026|Ninguém sabe dizer quando a insulina volta.|Nobody can say when the insulin will be back.
+P|+|5|A|2026|Nunca fui tão bem tratada em um posto de saúde.|I've never been so well treated at a health clinic.
+P|-|1|B|2023|Num tem dotô no postinho faz um mês.|There's been no doctor at the little clinic for a month.
+P|-|2|B|2024|Fui no postinho com o menino quente e mandaram voltar pra casa.|I took my feverish boy to the little clinic and they sent us home.
+P|+|5|B|2024|As meninas do postinho são um amor, me trataram mt bem.|The girls at the little clinic are lovely, they treated me really well.
+P|-|1|B|2025|Cheguei cedinho no postinho e a ficha já tinha acabado.|I got to the little clinic really early and the tickets had already run out.
+P|-|1|B|2025|Cadê a injeção de açúcar do postinho? Minha vó tá sem.|Where's the sugar injection at the little clinic? My gran is out of it.
+P|0|3|B|2026|O postinho abre sábado pra tomar vacina?|Does the little clinic open on Saturday for vaccines?
+P|+|4|B|2026|Dotô novo do postinho é massa, explica tudinho.|The new doctor at the little clinic is great, explains everything.
+P|-|1|B|2026|Minha vó passou mal e o postinho tava fechado.|My gran fell ill and the little clinic was closed.
+R|-|1|C|2022|O buraco da rua do mercado já furou dois pneus meus.|The pothole on the market street has already burst two of my tyres.
+R|-|2|A|2022|A lâmpada do poste queimou e a esquina ficou escura.|The street lamp burned out and the corner is dark.
+R|+|4|C|2022|Consertaram a calçada da escola em uma semana. Ótimo trabalho.|They repaired the school pavement in a week. Great work.
+R|0|3|E|2022|Quando começa a obra da ponte da Estação?|When do the Estação bridge works start?
+R|-|1|E|2023|Abriram um buraco para consertar o cano e não fecharam.|They dug a hole to fix the pipe and never filled it.
+R|-|2|C|2023|O semáforo da avenida fica verde para os dois lados.|The traffic light on the avenue goes green both ways.
+R|i|1|E|2023|Lindo o lago que abriram na minha rua. Só faltam os patos.|Lovely lake they've opened on my street. Only the ducks are missing.
+R|+|5|A|2023|A praça nova ficou linda e bem iluminada.|The new square is beautiful and well lit.
+R|-|1|A|2023|Minha mãe caiu na calçada quebrada e machucou o joelho.|My mother fell on the broken pavement and hurt her knee.
+R|0|3|C|2023|Posso plantar uma árvore na calçada da minha casa?|May I plant a tree on the pavement outside my house?
+R|-|2|E|2024|O asfalto novo já está cheio de rachadura.|The new asphalt is already full of cracks.
+R|-|1|C|2024|Três postes apagados na avenida e nenhuma previsão de conserto.|Three street lamps out on the avenue and no date for repair.
+R|+|4|E|2024|Trocaram as lâmpadas e agora a rua ficou clara.|They changed the lamps and now the street is bright.
+R|i|1|C|2024|Parabéns, o buraco fez aniversário de um ano.|Congratulations, the pothole just turned one.
+R|-|2|A|2024|A placa da esquina caiu e os carros entram na contramão.|The corner sign fell and cars drive the wrong way.
+R|0|3|A|2024|A rua do Alto vai ser asfaltada este ano?|Will the Alto street be paved this year?
+R|-|1|E|2024|O barulho da obra começa às cinco da manhã.|The noise from the works starts at five in the morning.
+R|+|5|C|2024|Não faltou luz nenhuma noite desde a troca da fiação.|The lights haven't failed a single night since the rewiring.
+R|-|2|C|2025|A faixa de pedestre sumiu depois da obra.|The pedestrian crossing vanished after the works.
+R|-|1|A|2025|O galho da árvore caiu em cima do fio e solta faísca.|The tree branch fell on the wire and it's sparking.
+R|+|4|A|2025|Taparam o buraco da ladeira no mesmo dia. Gostei da rapidez.|They filled the pothole on the hill the same day. I liked how fast it was.
+R|-|2|E|2025|A obra da ponte parou e o desvio passa pela minha porta.|The bridge works stopped and the detour goes past my door.
+R|0|3|C|2025|Quem cuida da poda das árvores da avenida?|Who looks after pruning the trees on the avenue?
+R|-|1|C|2025|Não dá para andar de noite: a rua inteira está sem luz.|You can't walk at night: the whole street has no light.
+R|i|1|A|2025|Excelente a pintura da faixa: durou uma chuva inteira.|Excellent crossing paint: it lasted one whole rain.
+R|+|5|E|2025|A ponte ficou pronta antes do prazo. Nunca pensei que veria isso.|The bridge was finished ahead of schedule. I never thought I'd see that.
+R|-|2|A|2026|Colocaram o poste no meio da calçada e a cadeira de rodas não passa.|They put the lamp post in the middle of the pavement and a wheelchair can't get by.
+R|-|1|E|2026|O bueiro está sem tampa na frente da escola.|The manhole has no cover in front of the school.
+R|+|4|C|2026|O semáforo novo organizou a avenida.|The new traffic light sorted out the avenue.
+R|0|3|E|2026|A rua da feira fecha para carro no domingo?|Is the market street closed to cars on Sunday?
+R|-|2|C|2026|A luz do poste pisca a noite toda na minha janela.|The street lamp flickers all night at my window.
+R|-|1|A|2026|Ninguém conserta a calçada, e já caíram três pessoas.|Nobody repairs the pavement, and three people have fallen.
+R|+|5|A|2026|A rampa da calçada não tem degrau, e meu pai passa sozinho.|The kerb ramp has no step, and my father gets by on his own.
+R|-|2|E|2026|O asfalto afundou depois da chuva e a rua virou um degrau.|The asphalt sank after the rain and the street became a step.
+R|-|1|B|2022|A rua tá no breu faz dias, ninguém troca a luz.|The street has been pitch black for days, nobody changes the light.
+R|-|2|B|2023|Cratera na frente de casa, carro nenhum passa.|A crater outside my house, no car can get through.
+R|+|4|B|2024|Ajeitaram a ladeira da Barra, ficou top.|They fixed the Barra hill, it's top notch.
+R|-|1|B|2024|Caí na cratera de noite pq num tem luz nenhuma.|I fell into the crater at night because there's no light at all.
+R|-|2|B|2025|Passa obra em todo canto, menos na Barra.|There are works everywhere except in Barra.
+R|-|1|B|2025|Choveu, a ladeira virou lama e ninguém sobe.|It rained, the hill turned to mud and nobody can get up.
+R|0|3|B|2026|Vão ajeitar a ladeira esse ano ou num vão?|Are they going to fix the hill this year or not?
+R|+|5|B|2026|Agora tem luz até no beco, obrigada viu!|Now there's light even in the alley, thank you!
+R|-|1|B|2026|Fio caído no beco faz três dias, tá um perigo.|A wire has been down in the alley for three days, it's dangerous.
+F|-|1|C|2022|Comprei tomate na feira e metade estava estragada.|I bought tomatoes at the market and half were rotten.
+F|-|2|A|2022|A balança da barraca de peixe está errada, pesei em casa.|The scales at the fish stall are wrong, I weighed it at home.
+F|+|5|C|2022|A feira de domingo tem a melhor fruta da cidade.|The Sunday market has the best fruit in town.
+F|0|3|E|2022|A feira vai abrir na véspera de Natal?|Will the market open on Christmas Eve?
+F|-|1|E|2022|O feirante gritou comigo porque pedi a nota.|The stallholder shouted at me because I asked for a receipt.
+F|+|4|A|2023|O pastel da feira continua ótimo e com preço justo.|The market's pastel is still great and fairly priced.
+F|-|2|C|2023|O preço da banana muda conforme a cara do freguês.|The price of bananas changes with the customer's face.
+F|i|1|C|2023|Que delícia, comprei queijo e ganhei um bolor de brinde.|How delicious, I bought cheese and got mould as a gift.
+F|-|1|A|2023|Não gostei da feira: peixe sem gelo no sol do meio-dia.|I didn't like the market: fish with no ice in the midday sun.
+F|+|5|E|2023|O rapaz da barraca de verdura separou tudo para mim. Muito gentil.|The young man at the greens stall set everything aside for me. Very kind.
+F|0|3|C|2023|Como consigo uma vaga para vender bolo na feira?|How do I get a spot to sell cake at the market?
+F|-|2|E|2023|A fila do caixa da feira é longa e não anda.|The queue to pay at the market is long and doesn't move.
+F|-|1|C|2024|Recebi o troco errado e o feirante não quis conferir.|I got the wrong change and the stallholder refused to check.
+F|+|4|C|2024|A barraca de queijo deixa provar antes. Gostei muito.|The cheese stall lets you taste first. I liked it a lot.
+F|-|2|A|2024|O corredor da feira está tão apertado que o carrinho não passa.|The market aisle is so narrow that the trolley can't get through.
+F|0|3|A|2024|Tem barraca de produto orgânico na feira do Alto?|Is there an organic produce stall at the Alto market?
+F|i|1|E|2024|Adorei o tomate: duro como pedra e caro como joia.|Loved the tomato: hard as a rock and dear as a jewel.
+F|-|1|E|2024|A carne da barraca estava com cheiro ruim.|The meat at the stall smelled bad.
+F|+|5|A|2024|Não troco a feira por mercado nenhum: tudo fresco.|I wouldn't trade the market for any supermarket: everything's fresh.
+F|-|2|C|2024|Cobraram a sacola sem avisar e ainda reclamaram da nota.|They charged for the bag without warning and even complained about the banknote.
+F|+|4|E|2025|A feira mudou para a praça coberta e melhorou muito.|The market moved to the covered square and improved a lot.
+F|-|1|A|2025|O peixe parecia fresco e não estava: passei mal a noite toda.|The fish looked fresh and wasn't: I was ill all night.
+F|0|3|E|2025|Qual o dia da feira na Estação?|What day is the market in Estação?
+F|-|2|C|2025|A barraca da banana ocupa a porta da minha casa.|The banana stall blocks my front door.
+F|+|5|C|2025|O feirante devolveu o dinheiro sem discutir. Excelente.|The stallholder gave me my money back without arguing. Excellent.
+F|-|1|E|2025|Achei pedra no feijão e cobraram o preço do melhor.|I found stones in the beans and they charged the top price.
+F|i|1|A|2025|Parabéns pela promoção: leve dois ovos quebrados e pague três.|Congratulations on the offer: take two broken eggs and pay for three.
+F|+|4|A|2025|A feira está mais organizada e o preço ficou visível.|The market is better organised and the prices are on display.
+F|-|2|A|2026|O preço dobrou no feriado e a fruta era da semana passada.|The price doubled on the holiday and the fruit was last week's.
+F|0|3|C|2026|A feira aceita cartão ou só dinheiro?|Does the market take cards or only cash?
+F|-|1|C|2026|Não compro mais na barraca de peixe, a balança nunca bate.|I don't buy from the fish stall any more, the scales are never right.
+F|+|5|E|2026|Nunca comi morango tão doce. A feira está de parabéns.|I've never eaten such sweet strawberries. Well done to the market.
+F|-|2|E|2026|O som da barraca de disco está alto demais.|The music from the record stall is far too loud.
+F|+|4|C|2026|Achei tudo na feira, gastei pouco e fui bem atendido.|I found everything at the market, spent little and was well served.
+F|-|1|A|2026|Venderam ovo podre e ninguém assume a culpa.|They sold rotten eggs and nobody takes the blame.
+F|-|1|B|2023|A macaxeira da feirinha tava toda preta por dentro.|The cassava at the little market was all black inside.
+F|+|5|B|2024|Feirinha da Barra é a melhor, tudo fresquinho.|Barra's little market is the best, everything nice and fresh.
+F|-|2|B|2024|O moço do peixe roubou no peso, conferi em casa.|The fish guy cheated on the weight, I checked at home.
+F|-|1|B|2025|Jerimum caro desse jeito num dá pra levar.|Pumpkin this expensive, no way I can take it.
+F|+|4|B|2025|Achei macaxeira boa e barata, voltei feliz.|I found good cheap cassava, went home happy.
+F|0|3|B|2026|Vai ter feirinha no São João?|Will there be a little market at São João?
+F|-|2|B|2026|A moça num tinha troco e fiquei no prejuízo.|The girl had no change and I lost out.
+F|-|1|B|2026|Camarão passado na feirinha, a casa toda passou mal.|Off prawns at the little market, the whole household got ill.
+L|-|1|C|2022|O caminhão do lixo não passa há uma semana.|The bin lorry hasn't come for a week.
+L|-|2|E|2022|A lixeira da praça está cheia e o lixo cai no chão.|The bin in the square is full and rubbish falls on the ground.
+L|+|4|A|2022|A varrição da rua voltou e a calçada ficou limpa.|Street sweeping is back and the pavement is clean.
+L|0|3|C|2022|Qual o dia da coleta seletiva no Centro?|What day is recycling collected in Centro?
+L|-|1|A|2023|Jogam entulho no terreno e aparece rato em casa.|People dump rubble on the plot and rats turn up at home.
+L|i|1|E|2023|Que perfume maravilhoso o do lixo acumulado na esquina.|What a wonderful perfume from the rubbish piled on the corner.
+L|+|5|C|2023|Os garis trabalham com alegria e deixam tudo limpo.|The street cleaners work cheerfully and leave everything clean.
+L|-|2|C|2023|O caminhão do lixo passa às cinco e acorda o bairro.|The bin lorry comes at five and wakes the neighbourhood.
+L|-|1|E|2023|O cheiro do esgoto aberto entra pela janela.|The smell of the open sewer comes in through the window.
+L|0|3|A|2024|Onde entrego pilha e remédio vencido?|Where do I hand in batteries and expired medicine?
+L|-|2|A|2024|Recolheram o lixo e deixaram metade espalhada na calçada.|They collected the rubbish and left half of it scattered on the pavement.
+L|+|4|C|2024|A coleta seletiva não atrasou nenhuma semana.|Recycling collection hasn't been late a single week.
+L|-|1|C|2024|O terreno baldio está com mato alto e água parada.|The empty plot has tall weeds and standing water.
+L|i|1|A|2024|Ótima ideia tirar a lixeira: agora o lixo mora no chão.|Great idea to remove the bin: now the rubbish lives on the ground.
+L|+|5|E|2024|Limparam o rio e a praça no mutirão. Ficou lindo.|They cleaned the river and the square in the clean-up. It looks beautiful.
+L|-|2|E|2025|Não tem lixeira na praça da Estação.|There's no bin in the Estação square.
+L|-|1|A|2025|O lixo do mercado fica na rua até segunda-feira.|The supermarket's rubbish stays on the street until Monday.
+L|0|3|E|2025|Vocês recolhem sofá velho? Como peço?|Do you collect old sofas? How do I ask?
+L|+|4|E|2025|Colocaram lixeira nova e o cheiro ruim acabou.|They put in a new bin and the bad smell is gone.
+L|-|1|C|2025|Queimam lixo no terreno e a fumaça entra em casa.|They burn rubbish on the plot and the smoke gets into the house.
+L|-|2|C|2026|O caminhão misturou o reciclável com o lixo comum.|The lorry mixed the recycling with the ordinary rubbish.
+L|+|5|A|2026|Nunca vi a rua tão limpa depois da feira.|I've never seen the street so clean after the market.
+L|-|1|E|2026|Água parada no terreno e mosquito no bairro inteiro.|Standing water on the plot and mosquitoes all over the neighbourhood.
+L|0|3|C|2026|A coleta de lixo muda de horário no feriado?|Does the rubbish collection time change on the holiday?
+L|-|2|A|2026|Varreram a rua e empurraram a sujeira para o bueiro.|They swept the street and pushed the dirt into the drain.
+L|-|1|B|2023|O carro do lixo num sobe a ladeira da Barra.|The rubbish truck doesn't come up the Barra hill.
+L|-|2|B|2024|Mosquito demais por causa do valão aberto.|Way too many mosquitoes because of the open ditch.
+L|+|4|B|2025|O mutirão limpou o valão, ficou outra coisa.|The clean-up cleared the ditch, it's like another place.
+L|-|1|B|2026|Valão entupido, o fedor tá demais.|Blocked ditch, the stink is too much.
+L|-|1|B|2026|Faz dez dias q num recolhem nada na Barra.|It's been ten days since they collected anything in Barra.
+O|-|1|C|2023|Pedi para descer no ponto do hospital e o motorista seguiu direto.|I asked to get off at the hospital stop and the driver carried on.
+O|-|2|E|2022|O ônibus chega tão cheio que não dá nem para entrar.|The bus arrives so full that you can't even get on.
+O|+|5|A|2022|A viagem até o Centro ficou mais rápida com a faixa exclusiva.|The ride to Centro got faster with the bus lane.
+O|-|1|A|2024|O motorista discutiu com uma passageira e todos desceram com medo.|The driver argued with a passenger and everyone got off scared.
+O|0|3|E|2025|A linha 9 aceita bicicleta nos fins de semana?|Does line 9 take bicycles at weekends?
+O|+|4|C|2023|Viajo todo dia na linha 3 e quase sempre vou sentado.|I ride line 3 every day and almost always get a seat.
+O|-|2|A|2025|Só um carro na linha 12 para o bairro inteiro.|Only one bus on line 12 for the whole neighbourhood.
+O|-|1|E|2024|A porta do ônibus prendeu a mochila do meu filho.|The bus door trapped my son's backpack.
+P|-|1|C|2022|Saí do posto sem atendimento depois de três horas na fila.|I left the clinic without being seen after three hours in the queue.
+P|-|2|A|2023|Remarcaram minha consulta pela terceira vez.|They rescheduled my appointment for the third time.
+P|+|5|E|2024|O médico descobriu meu problema no primeiro exame.|The doctor found my problem on the first test.
+P|-|1|E|2023|O posto mandou meu pai embora com falta de ar.|The clinic sent my father home short of breath.
+P|+|4|C|2023|A recepção ficou mais organizada com a senha.|Reception is better organised now with numbered tickets.
+P|0|3|C|2024|Preciso estar em jejum para a coleta de sangue?|Do I need to fast before the blood test?
+P|-|2|A|2022|A farmácia do posto fecha antes do fim das consultas.|The clinic pharmacy closes before appointments end.
+P|-|1|A|2025|Marcaram o exame e a máquina está quebrada desde janeiro.|They booked the test and the machine has been broken since January.
+R|-|1|C|2026|A tampa do bueiro cedeu e um carro ficou preso.|The manhole cover gave way and a car got stuck.
+R|-|2|E|2022|Falta placa na rua nova e os entregadores se perdem.|The new street has no sign and delivery people get lost.
+R|+|5|E|2023|Pintaram a ciclovia e ficou seguro pedalar até o trabalho.|They painted the cycle lane and it's safe to ride to work now.
+R|-|1|A|2022|O poste está torto e pode cair em cima da casa.|The lamp post is leaning and could fall on the house.
+R|+|4|C|2025|Asfaltaram a rua do mercado e o barulho diminuiu.|They paved the market street and the noise went down.
+R|0|3|A|2025|Como peço um quebra-mola na frente da creche?|How do I request a speed bump in front of the nursery?
+R|-|2|C|2024|O semáforo de pedestre não dá tempo de atravessar.|The pedestrian light doesn't give you time to cross.
+R|-|1|E|2025|A calçada da Estação acaba no meio do caminho.|The Estação pavement ends halfway along.
+F|-|1|C|2025|Paguei por um quilo de uva e levei setecentos gramas.|I paid for a kilo of grapes and got seven hundred grams.
+F|+|5|A|2023|A senhora da barraca de flores faz o domingo mais bonito.|The lady at the flower stall makes Sunday prettier.
+F|-|2|E|2024|As barracas abrem tarde e acabam os produtos bons.|The stalls open late and the good produce runs out.
+F|+|4|C|2022|Comprei verdura fresca e barata na feira do Centro.|I bought fresh, cheap greens at the Centro market.
+F|-|1|A|2022|Achei uma barata na caixa de morango.|I found a cockroach in the strawberry box.
+F|0|3|A|2026|Posso levar meu cachorro na feira?|Can I bring my dog to the market?
+F|-|2|C|2026|Ninguém coloca o preço, e a gente descobre na hora de pagar.|Nobody puts up the price, and we find out when it's time to pay.
+F|+|5|E|2022|O mel da barraca do fundo é excelente.|The honey at the back stall is excellent.
+L|-|1|A|2022|O lixo ficou três dias na porta e os cachorros rasgaram o saco.|The rubbish sat at the door for three days and dogs tore the bag.
+L|-|2|C|2025|A praça amanhece cheia de garrafa e copo de plástico.|The square wakes up full of bottles and plastic cups.
+L|+|4|C|2026|Recolheram o sofá velho um dia depois do pedido.|They collected the old sofa a day after I asked.
+L|-|1|E|2024|O esgoto voltou pelo ralo e inundou a cozinha.|Sewage came back up the drain and flooded the kitchen.
+L|0|3|E|2023|Posso colocar vidro na coleta seletiva?|Can I put glass in the recycling?
+L|+|5|A|2024|A rua do Alto nunca esteve tão bem varrida.|The Alto street has never been so well swept.
+L|-|2|E|2026|A lixeira quebrou e colocaram um balde no lugar.|The bin broke and they put a bucket in its place.
+L|-|1|C|2022|Deixaram um colchão molhado na calçada há um mês.|Someone left a wet mattress on the pavement a month ago.
+O|+|5|C|2022|Gostei do ônibus novo, a viagem ficou confortável.|I liked the new bus, the ride is comfortable now.
+O|-|1|C|2022|Não gostei do ônibus novo, a viagem ficou apertada.|I didn't like the new bus, the ride is cramped now.
+O|+|4|E|2022|Motorista gentil e ônibus na hora, obrigada.|Kind driver and the bus on time, thank you.
+O|+|5|A|2022|A cobradora ajudou minha mãe a subir. Muito gentil.|The conductor helped my mother get on. Very kind.
+O|-|2|A|2023|O motorista não foi gentil e a viagem não foi tranquila.|The driver wasn't kind and the ride wasn't smooth.
+O|+|4|C|2024|A linha 3 melhorou muito, chega na hora e vai limpa.|Line 3 has improved a lot, it's on time and clean.
+O|-|2|E|2024|A linha 7 não melhorou nada com o horário novo.|Line 7 hasn't improved at all with the new timetable.
+O|+|5|E|2025|Excelente ideia o cartão de passagem para a família.|Excellent idea, the family fare card.
+O|+|4|A|2025|Agora o ônibus passa de dez em dez minutos. Ótimo!|Now the bus comes every ten minutes. Great!
+O|i|1|A|2026|Ótimo motorista, excelente memória: lembrou de parar só no fim da linha.|Great driver, excellent memory: he remembered to stop only at the end of the line.
+O|+|5|C|2026|Adorei a linha noturna, voltei do trabalho tranquila.|I loved the night line, I got home from work at ease.
+O|+|4|B|2023|O motô novo é gentil e o busu vem limpinho.|The new driver is kind and the bus comes nice and clean.
+O|+|5|B|2025|Gostei do busu com ar, ficou massa demais.|I liked the bus with air con, it turned out really great.
+O|-|1|B|2024|Gostei não do busu novo, aperta tudo.|Didn't like the new bus, no, it squashes everyone.
+P|+|5|C|2022|Gostei do atendimento no posto, todos atenciosos.|I liked the service at the clinic, everyone was caring.
+P|+|5|A|2022|A enfermeira foi gentil e a vacina nem doeu.|The nurse was kind and the jab didn't even hurt.
+P|+|4|E|2022|Consulta marcada em uma semana. Fiquei feliz.|Appointment booked within a week. I was happy.
+P|+|4|C|2024|Recepção rápida e médico atencioso. Obrigado!|Quick reception and a caring doctor. Thank you!
+P|-|1|A|2023|O médico não foi atencioso e não explicou nada.|The doctor wasn't caring and didn't explain anything.
+P|-|2|E|2025|O atendimento não foi bom e a recepção não ajudou.|The service wasn't good and reception didn't help.
+P|+|5|C|2025|Excelente equipe, resolveram meu problema na hora.|Excellent team, they solved my problem on the spot.
+P|+|4|A|2025|Ótimo o posto abrir mais cedo, consegui ir antes do trabalho.|Great that the clinic opens earlier, I managed to go before work.
+P|+|5|E|2026|Adorei a doutora, explicou o exame linha por linha.|I loved the doctor, she explained the test line by line.
+P|i|1|E|2026|Excelente memória a do posto: esqueceram de mim duas vezes.|Excellent memory at the clinic: they forgot me twice.
+P|+|4|C|2026|Perdi o medo de exame com a enfermeira do posto. Obrigada.|The clinic nurse cured my fear of tests. Thank you.
+P|+|5|B|2023|Fui bem tratado no postinho, gente boa demais.|I was well treated at the little clinic, really good people.
+P|+|4|B|2025|Gostei do postinho pintado, ficou lindo.|I liked the freshly painted little clinic, it looks beautiful.
+P|-|2|B|2026|Gostei não da recepção, moça sem paciência.|Didn't like the reception, no, the girl had no patience.
+R|+|5|C|2022|A rua ficou ótima depois do asfalto novo. Obrigado!|The street is great after the new asphalt. Thank you!
+R|+|4|A|2022|Gostei da iluminação da praça, ficou segura.|I liked the lighting in the square, it feels safe.
+R|+|5|E|2024|Excelente a equipe da obra: limparam tudo no fim do dia.|Excellent works crew: they cleaned everything up at the end of the day.
+R|-|2|C|2023|A obra não ficou boa, a calçada continua torta.|The works didn't turn out well, the pavement is still uneven.
+R|-|1|E|2022|Não gostei da praça nova: tiraram as árvores.|I didn't like the new square: they took the trees out.
+R|+|4|C|2023|A rampa nova ajudou muito, obrigada pela rapidez.|The new ramp helped a lot, thanks for being so quick.
+R|+|5|A|2024|A rua ficou bonita com as árvores novas.|The street is pretty with the new trees.
+R|+|4|E|2025|Melhorou a luz da Estação, agora volto a pé tranquilo.|The lighting in Estação has improved, now I walk home at ease.
+R|i|1|C|2026|Maravilha de obra: a rua ficou ótima para barco.|Marvellous works: the street is now great for boats.
+R|i|1|E|2026|Adorei a calçada nova, dá para tropeçar com conforto.|Loved the new pavement, you can trip in comfort.
+R|+|5|C|2026|Muito boa a ponte nova, parabéns aos operários.|The new bridge is very good, congratulations to the workers.
+R|+|4|B|2023|Trocaram a luz do beco, ficou massa.|They changed the alley light, it's great now.
+R|-|2|B|2024|Gostei não da obra, deixaram a cratera pior.|Didn't like the works, no, they left the crater worse.
+F|+|5|C|2023|Gostei da feira: fruta fresca e feirante gentil.|I liked the market: fresh fruit and kind stallholders.
+F|+|4|E|2023|Excelente a barraca de temperos, voltei com a sacola cheia.|Excellent spice stall, I came home with a full bag.
+F|+|5|A|2022|A fruta estava doce e o preço ótimo.|The fruit was sweet and the price was great.
+F|-|2|E|2022|A fruta não estava boa e o preço não era justo.|The fruit wasn't good and the price wasn't fair.
+F|-|1|A|2023|O feirante não foi gentil, e a verdura não estava fresca.|The stallholder wasn't kind, and the greens weren't fresh.
+F|+|4|C|2025|Ótimo domingo na feira com música e pastel.|Great Sunday at the market with music and pastel.
+F|+|5|E|2024|Adorei o bolo da barraca da Estação. Parabéns!|I loved the cake at the Estação stall. Congratulations!
+F|+|4|A|2026|Feira limpa, organizada e com produto fresco. Gostei.|Clean, organised market with fresh produce. I liked it.
+F|i|1|C|2025|Excelente peixe, tão fresco que já estava falando.|Excellent fish, so fresh it had started to talk.
+F|i|1|E|2026|Ótimo atendimento na barraca: gritaram comigo com muita educação.|Great service at the stall: they shouted at me very politely.
+F|+|5|B|2023|O moço da macaxeira é gentil, escolhe a melhor pra mim.|The cassava man is kind, he picks the best one for me.
+F|+|4|B|2026|Jerimum docinho e barato, gostei demais.|Sweet, cheap pumpkin, I liked it very much.
+F|-|1|B|2024|Gostei não da feirinha hoje, tudo murcho.|Didn't like the little market today, no, everything was wilted.
+L|+|5|C|2022|Obrigada aos garis, a praça ficou linda.|Thank you to the street cleaners, the square looks lovely.
+L|+|4|E|2022|Gostei da coleta nova, passa no horário.|I liked the new collection, it comes on schedule.
+L|+|5|A|2023|O bairro está limpo e sem cheiro. Parabéns!|The neighbourhood is clean and has no smell. Congratulations!
+L|-|2|A|2025|A coleta nova não é boa: não passa no horário.|The new collection isn't good: it doesn't come on schedule.
+L|+|4|C|2025|O rio melhorou muito, até voltou a ter peixe.|The river has improved a lot, there are even fish again.
+L|+|5|E|2026|Excelente o mutirão contra o mosquito, equipe atenciosa.|Excellent mosquito drive, a caring team.
+L|i|1|C|2024|Adorei a nova decoração da praça: cinquenta sacos de lixo.|Loved the square's new decoration: fifty rubbish bags.
+L|i|1|E|2025|Parabéns pela limpeza: a poeira foi toda para dentro de casa.|Congratulations on the cleaning: all the dust went into my house.
+L|+|4|A|2025|A lixeira com tampa ajudou, obrigado pela ideia.|The bin with a lid helped, thanks for the idea.
+L|+|5|B|2024|Limparam o beco todinho, ficou lindo demais.|They cleaned the whole alley, it looks so lovely.
+L|-|1|B|2025|Gostei não do mutirão, deixaram o lixo no valão.|Didn't like the clean-up, no, they left the rubbish in the ditch.
+O|+|4|E|2023|O ponto novo da Estação tem luz e banco. Gostei.|The new Estação stop has light and a bench. I liked it.
+O|+|5|C|2024|Motorista atencioso, esperou a cadeira de rodas subir.|Caring driver, he waited for the wheelchair to get on.
+P|+|4|A|2024|Sem fila e sem demora, saí do posto em meia hora.|No queue and no delay, I left the clinic in half an hour.
+P|+|5|E|2023|Não faltou remédio e não faltou carinho.|There was no shortage of medicine and no shortage of care.
+R|+|4|E|2026|Sem buraco e sem poeira: a rua da Estação mudou.|No potholes and no dust: the Estação street has changed.
+R|+|5|A|2023|A obra não atrasou e não fez sujeira.|The works didn't run late and didn't make a mess.
+F|+|4|C|2024|Comprei sem medo: a balança não erra mais.|I bought without worry: the scales aren't wrong any more.
+F|+|5|A|2025|Nunca saí da feira sem um sorriso do feirante.|I've never left the market without a smile from a stallholder.
+L|+|4|E|2024|Não vejo mais lixo no rio, que alegria.|I don't see rubbish in the river any more, what joy.
+L|+|4|C|2023|Sem cheiro, sem rato, sem mosquito: a limpeza funcionou.|No smell, no rats, no mosquitoes: the cleaning worked.
