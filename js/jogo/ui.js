@@ -22,8 +22,9 @@ export function s(tag, attrs = {}, ...filhos) {
 
 // A região de avisos do leitor de tela nasce com a página: se ela só surgisse no primeiro aviso, ele não seria lido.
 let vivo = document.getElementById('anuncio');
-if (!vivo) { vivo = h('div', { id: 'anuncio', class: 'visualmente-oculto', 'aria-live': 'polite' }); document.body.append(vivo); }
+if (!vivo && document.body) { vivo = h('div', { id: 'anuncio', class: 'visualmente-oculto', 'aria-live': 'polite' }); document.body.append(vivo); }
 export function anunciar(msg) {
+  if (!vivo) return;
   vivo.textContent = '';
   setTimeout(() => { vivo.textContent = msg; }, 50);
 }
