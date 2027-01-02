@@ -1,5 +1,6 @@
 // Lyrebird.nlp: abertura do jogo, rotas e telas (os quatro móveis de gavetas, caderno, selos).
 // Rotas: #/  #/mundo/N  #/missao/ID  #/revisao  #/diagnostico[/N]  #/projeto  #/diario  #/conquistas  #/certificado  #/oficina  #/ave  #/fontes
+import { aindaFechada } from './cuidados.js';
 import { t, tx, L, getLang, setLang, idiomaInicial, nomeMundo, NOME_MUNDO } from './i18n.js';
 import { h, rico, fala, anunciar, limpar, rodape, cena, bicho, cliqueSeparado } from './ui.js';
 import * as E from './estado.js';
@@ -142,7 +143,7 @@ const CADERNO = { 8: '08-temas-nmf-lda', 9: '09-word2vec-fasttext', 10: '10-ajus
 // ---------- um mundo: a gravura e as três missões ----------
 function telaMundo(n) {
   const m = C.mundos[n - 1];
-  if (!m || !mundoLiberado(C, m)) { location.hash = '#/'; return; }
+  if (!m || !mundoLiberado(C, m)) { if (m) aindaFechada(); location.replace('#/'); return; }
   const pronto = feitasNoMundo(m) === m.missoes.length;
   limpar(raiz).append(h('div', { class: 'pagina larga' }, h('a', { class: 'voltar', href: '#/' }, '‹ ', t('voltarEstante')),
     h('article', { class: 'papel mundo' }, h('div', { class: 'mundo-topo' }, h('figure', { class: 'mundo-fig', 'aria-hidden': 'true' }, cena(m.numero, pronto ? 'pronto' : 'traco')),
